@@ -1,1 +1,1 @@
-Welcome to the openscholar wiki!
+page 1
