@@ -6,4 +6,5 @@ spaces[types][] = site
 ```
 The `vsite` module detects these settings and allows each OS Site to enable and configure the feature on a site-by-site basis.
 
-*See also:* [[Anatomy of a vsite feature]]
+###See also
+*[[Anatomy of a vsite feature]]
