@@ -1,0 +1,18 @@
+*Note: These instructions are for OpenScholar 3.0 (Drupal 7)*
+
+1. Create content types and fields
+1. Copy the _Permissions > Node_ settings for the new content types & fields.
+1. Create views and view displays
+1. Create box blocks
+1. Create context with view and content type conditions
+1. Add _Blocks_ reactions to context
+1. Create a feature with name OS Things
+1. Add these two lines to the bottom of the info file:
+   ```yaml
+   types[spaces]=og
+   types[spaces]=sites
+   ```
+
+## See also
+* [[Vsite features]]
+* [[Anatomy of a vsite feature]]
