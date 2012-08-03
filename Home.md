@@ -1,5 +1,8 @@
-# OpenScholar
-(A full-featured open-source web site-creation package designed for the academic community)
+## OpenScholar 
+OpenScholar: web site-creation package
+* full-featured
+* open-source
+* designed for the academic community)
 
 ## Getting Started
 
@@ -7,6 +10,8 @@
 1. Create an OS Site
 1. Customize everything really simply
 1. Repeat steps 2-4
+
+## Site Building
 
 OpenScholar simplifies and enhances many common site features into a Control Panel (`cp.module`). The control panel provides four main sections:
 
