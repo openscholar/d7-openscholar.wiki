@@ -1,5 +1,4 @@
-## OpenScholar 
-OpenScholar: web site-creation package
+## OpenScholar: web site-creation package
 * full-featured
 * open-source
 * designed for the academic community)
