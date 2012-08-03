@@ -13,4 +13,4 @@ A typical [[vsite feature|vsite features]] includes these components:
 
 ## See also
 
-* How to create a vsite feature
+* [[How to create a vsite feature]]
