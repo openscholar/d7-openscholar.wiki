@@ -1,6 +1,5 @@
-# OpenScholar Wiki
-
-OpenScholar is a full-featured open-source web site-creation package designed for the academic community.
+# OpenScholar
+(A full-featured open-source web site-creation package designed for the academic community)
 
 ## Getting Started
 
