@@ -9,8 +9,8 @@
 1. Create a feature with name OS Things
 1. Add these two lines to the bottom of the info file:
    ```yaml
-   types[spaces]=og
-   types[spaces]=sites
+   spaces[types][] = og
+   spaces[types][] = site
    ```
 
 ## See also
