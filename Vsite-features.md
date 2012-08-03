@@ -1,4 +1,4 @@
-## Q: What is an OS Feature?
+## Q: What is a vsite Feature?
 A [features module](http://drupal.org/project/features) with this in the info file:
 ```yaml
 spaces[types][] = og
