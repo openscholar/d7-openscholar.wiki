@@ -3,6 +3,7 @@ A typical [[vsite feature|vsite features]] includes these components:
 *     Content type
 *     Views
 *     Context conditions & reactions
+*     Boxes
 *     Variables (Strongarm)
 *     Fields
 *     Permissions
