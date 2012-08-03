@@ -3,6 +3,8 @@
 * open-source
 * designed for the academic community
 
+For a non-technical overview, see the [User Documentation](http://scholar.harvard.edu/help/vsitehelp/User-Documentation)
+
 ## Getting Started
 
 1. [[Install]] the Drupal profile
