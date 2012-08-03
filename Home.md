@@ -3,12 +3,10 @@
 
 ## Getting Started
 
-* What happens when I install OpenScholar?
-When you install OpenScholar, you're installing a site creation platform. A single OpenScholar installation can host just one site, or multiple sites, each with user-selected appearance, features, settings and content.
-* What exactly is an OS Site?
-The _OS Site_ (`vsite`) content type uses organic groups, purl, spaces, context and more to optionally allow on-the-fly creation of new virtual sites on a single OpenScholar installation. Once you have created an OS Site, you'll see an intuitive interface that makes site creation and management a breeze.
-
-## Site Building
+1. Install the Drupal profile
+1. Create an OS Site
+1. Customize everything really simply
+1. Repeat steps 2-4
 
 OpenScholar simplifies and enhances many common site features into a Control Panel (`cp.module`). The control panel provides four main sections:
 
