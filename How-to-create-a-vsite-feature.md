@@ -6,7 +6,7 @@
 1. Create box blocks
 1. Create context with view and content type conditions
 1. Add _Blocks_ reactions to context
-1. Create a feature with name OS Things
+1. Create a feature with name OS Things and all the above components
 1. Add these two lines to the bottom of the info file:
    ```yaml
    spaces[types][] = og
