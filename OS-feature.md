@@ -1,5 +1,5 @@
 ## Q: What is an OS Feature?
-A: A [features module](http://drupal.org/project/features) with this in the info file:
+A [features module](http://drupal.org/project/features) with this in the info file:
 ```yaml
 spaces[types][] = og
 spaces[types][] = site
