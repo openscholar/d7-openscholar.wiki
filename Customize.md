@@ -10,7 +10,7 @@ Primary and secondary menus come out of the box, users can modify them and add t
 
 ### Features
 
-Read more about the anatomy of an [[OS feature]].
+Read more about the [[anatomy of a vsite feature]].
 
 ### Layout
 
