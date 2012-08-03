@@ -2,5 +2,5 @@
 ### Solution:
 Make sure your php.ini file has
 ```yaml
-memory_limit = 128M # or higher
+memory_limit = 128M ; or higher
 ```
