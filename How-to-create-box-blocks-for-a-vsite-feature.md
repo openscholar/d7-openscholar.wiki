@@ -17,7 +17,6 @@ If you have a View block display in your view, you may include the block as a wi
 function myfeature_os_widget(){
   $items = array();
   
-  // Displays "Archive" list of blog entry nodes by month
   $items['views-myfeature-block'] = array(
       'module' => 'views', 
       'delta' => 'myfeature-block', 
