@@ -1,7 +1,7 @@
 ## For Drupal 7
 
 1. Go to **Structure > Context** and edit your context
-1. Under **Conditions** use **<Add a condition>** to select a trigger.
+1. Under **Conditions** use **&lt;Add a condition&gt;** to select a trigger.
 
 Consider adding:
 * A Node type-based condition.
