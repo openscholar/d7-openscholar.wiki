@@ -6,4 +6,4 @@
 *Note: It is recommended you do not use fields to store inline files, inline images, or inline media for long text fields. Instead, use the [Media module](http://drupal.org/project/media).*
 
 ## See also
-* [[How to create a content type for a vsite module]]
+* [[How to create a content type for a vsite feature]]
