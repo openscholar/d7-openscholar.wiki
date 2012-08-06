@@ -1,7 +1,7 @@
 *Note: These instructions are for OpenScholar 3.0 (Drupal 7)*
 
 1. [[Create content types|How to create a content type for a vsite feature]] and [[fields|How to create fields for a vsite feature]]
-1. Copy the _Permissions > Node_ settings for the new content types & fields.
+1. [[Configure content permissions settings|How to configure content permissions for a vsite feature]] for the new content types & fields.
 1. Create views and view displays
 1. Create box blocks
 1. Create context with view and content type conditions
