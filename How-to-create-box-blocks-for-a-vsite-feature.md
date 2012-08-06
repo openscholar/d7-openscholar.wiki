@@ -8,7 +8,7 @@
 
 If you have a View block display in your view, you may include the block as a widget on the Control Panel Layout page with the following code in your feature's module file, after the features.inc `include_once` statement:
 
-```php
+```PHP
 /**
  * hook os_widget
  * 
