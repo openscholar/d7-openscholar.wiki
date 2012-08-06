@@ -4,9 +4,9 @@
 1. Under **Conditions** use **<Add a condition>** to select a trigger.
 
 Consider adding:
-* A content-type-based condition.
-* A view-based condition.
-* A path-based condition.
+* A Node type-based condition.
+* A Views-based condition.
+* A Path-based condition.
 
 ## See also
 
