@@ -26,4 +26,5 @@ function myfeature_os_widget(){
   );
   
   return $items;
+}
 ```
