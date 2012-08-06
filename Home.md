@@ -11,3 +11,11 @@ For a non-technical overview, see the [User Documentation](http://scholar.harvar
 1. [[Create an OS Site]]
 1. [[Customize]] everything really simply
 1. Repeat steps 2-4
+
+## Tutorials
+
+* [[How to create a vsite feature]]
+
+## Get Involved
+
+* IRC: freenode#openscholar
