@@ -6,4 +6,4 @@
 1. Configure any basic page/rss/block display settings, then **Continue & edit**
 
 ## See also
- * [[How to create view displays for a vsite featuree]]
+ * [[How to create view displays for a vsite feature]]
