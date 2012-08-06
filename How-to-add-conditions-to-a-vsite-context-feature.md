@@ -8,6 +8,8 @@ Consider adding:
 * A Views-based condition.
 * A Path-based condition.
 
+_Note: Avoid conditions that would impact the administrative or content-editting interfaces. For example, do not "Set on node form"._
+
 ## See also
 
 * [[How to add reactions to a vsite feature context]]
