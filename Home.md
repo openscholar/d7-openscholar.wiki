@@ -5,6 +5,7 @@
 
 For a non-technical overview, see the [User Documentation](http://scholar.harvard.edu/help/vsitehelp/User-Documentation)
 
+For developers, see the [[glossary]].
 ## Getting Started
 
 1. [[Install]] the Drupal profile ([[Troubleshooting]])
