@@ -1,6 +1,6 @@
 A number of OpenScholar terms have a different meaning than common Drupal usage. When in doubt, check here!
 
-### **Control Panel**
+### **Control Panel (CP)**
 
 * **Control Panel** is a simple administrative menu that appears at the top of the page for a _vsite admin_ user viewing an **OS Site** they have access to.
 
