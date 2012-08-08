@@ -1,4 +1,4 @@
-A typical [[vsite feature|vsite features]] includes these components:
+A typical [[OS App|OS Apps]] includes these components:
 
 ### Content type
 ### Views
