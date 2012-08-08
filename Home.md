@@ -15,7 +15,7 @@ For developers, see the [[glossary]].
 
 ## Tutorials
 
-* [[How to create a vsite feature]]
+* [[How to create an OS App]]
 
 ## Get Involved
 
