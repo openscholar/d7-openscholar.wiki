@@ -1,8 +1,9 @@
-You will need:
+## You will need
 * The new user's email address
 * User 1 or Administrator privileges
 * The URL path of the OS Site you want to modify
 
+## Instructions for Drupal 6 and 7
 1. Go to **Administer > Users**, then **Add user**
 1. Enter and make note of the username you select
 1. Enter the user's email address
