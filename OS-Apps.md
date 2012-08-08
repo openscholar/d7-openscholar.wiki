@@ -2,7 +2,7 @@
 A [Features module](http://drupal.org/project/features) that plays well with OpenScholar.
 
 ## Q: Why are these called Apps? They aren't [Drupal Apps](http://drupal.org/project/apps)!
-Integration with Drupal Apps is in the roadmap. For now, they are modified Features modules.
+Integration with Drupal Apps is in the roadmap. For now, they are modified Features modules. We do strive to make the existing OS Apps all KIT compliant.
 
 ## Q: How are OS Apps different from other Features modules?
 
