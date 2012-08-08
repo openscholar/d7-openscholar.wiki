@@ -5,12 +5,12 @@
 
 For a non-technical overview, see the [User Documentation](http://scholar.harvard.edu/help/vsitehelp/User-Documentation)
 
-For developers, see the [[glossary]].
+For developers, see the [glossary](https://github.com/openscholar/openscholar/wiki/Glossary).
 ## Getting Started
 
-1. [[Install]] the Drupal profile ([[Troubleshooting]])
-1. [[Create an OS Site]]
-1. [[Customize]] everything really simply
+1. [Install](https://github.com/openscholar/openscholar/wiki/Install) the Drupal profile ([Troubleshooting](https://github.com/openscholar/openscholar/wiki/Troubleshooting))
+1. [Create an OS Site](https://github.com/openscholar/openscholar/wiki/Create-an-os-site)
+1. [Customize](https://github.com/openscholar/openscholar/wiki/Customize) everything really simply
 1. Repeat steps 2-4
 
 ## Get Involved
@@ -21,4 +21,4 @@ For developers, see the [[glossary]].
 
 ## Tutorials
 
-* [[How to create an OS App]]
+* [How to create an OS App](https://github.com/openscholar/openscholar/wiki/How-to-create-an-os-app)
