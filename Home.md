@@ -13,10 +13,11 @@ For developers, see the [[glossary]].
 1. [[Customize]] everything really simply
 1. Repeat steps 2-4
 
-## Tutorials
-
-* [[How to create an OS App]]
-
 ## Get Involved
 
 * IRC: freenode#openscholar
+* [@scholar_harvard](http://twitter.com/scholar_harvard)
+
+## Tutorials
+
+* [[How to create an OS App]]
