@@ -20,4 +20,4 @@ The `vsite` module detects these settings and allows each *OS Site* to enable an
 * User permissions restrict users from adding content to other OS Sites on an OpenScholar installation.
 
 ###See also
-* [[Anatomy of a vsite feature]]
+* [[Anatomy of as OS App]]
