@@ -1,5 +1,7 @@
 *Note: These instructions are for OpenScholar 3.0 (Drupal 7)*
 
+After you have [[installed|install]] OpenScholar:
+
 1. [[Create content types|How to create a content type for a vsite feature]] and [[fields|How to create fields for a vsite feature]]
 1. [[Configure content permissions|How to configure content permissions for a vsite feature]] 
 1. [[Create views|How to create views for a vsite feature]] and [[view displays|How to create view displays for a vsite feature]]
