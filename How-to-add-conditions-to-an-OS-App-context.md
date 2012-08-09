@@ -12,4 +12,4 @@ _Note: Avoid conditions that would impact the administrative or content-editting
 
 ## See also
 
-* [[How to add reactions to an OS App feature context]]
+* [[How to add reactions to an OS App context]]
