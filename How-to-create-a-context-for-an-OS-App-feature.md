@@ -8,4 +8,4 @@
 
 ## See also
 
-* [[How to add conditions to vsite context feature]]
+* [[How to add conditions to an OS App context]]
