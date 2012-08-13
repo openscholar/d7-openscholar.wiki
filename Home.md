@@ -30,5 +30,5 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 * [How to create an OS App](https://github.com/openscholar/openscholar/wiki/How-to-create-an-os-app)
 
 ### Best Practices
-* [[How to implement parent-child entity relationships]]
+* [[Best practice: parent child entity relationships]]
 * [[Best Practice: Entity View Mode for flexible theming]]
