@@ -31,4 +31,4 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 
 ### Best Practices
 * [[How to implement parent-child entity relationships]]
-* [[Best Practice: Entity View Mode]]
+* [[Best Practice: Entity View Mode for flexible theming]]
