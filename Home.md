@@ -21,6 +21,14 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 
 ## Tutorials
 
-* [How to create an OS App](https://github.com/openscholar/openscholar/wiki/How-to-create-an-os-app)
+### Administration
+
 * [[Site Administration Guide]]
+
+### Tutorials
+
+* [How to create an OS App](https://github.com/openscholar/openscholar/wiki/How-to-create-an-os-app)
+
+### Best Practices
 * [[How to implement parent-child entity relationships]]
+* [[Best Practice: Entity View Mode]]
