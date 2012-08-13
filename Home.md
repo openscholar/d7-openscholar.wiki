@@ -25,7 +25,7 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 
 * [[Site Administration Guide]]
 
-### Tutorials
+### Recipes
 
 * [How to create an OS App](https://github.com/openscholar/openscholar/wiki/How-to-create-an-os-app)
 
