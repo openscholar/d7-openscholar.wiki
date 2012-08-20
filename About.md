@@ -1,10 +1,9 @@
 OpenScholar represents a paradigm shift in how the personal academic and research web sites are created and maintained. Built on the open-source framework Drupal, OpenScholar makes it possible to create academic web sites in a matter of seconds. Each web site comes with a suite of powerful tools from which users can facilitate the creation, distribution, and preservation of knowledge faster and more efficiently than ever before. OpenScholar supports customizable domains for every site, so site owners can keep their current domain name.
 
 ## Create web sites on the fly
-
-    OpenScholar allows users to create genuine, feature-rich web sites on the fly in seconds.
-    OpenScholar is designed to host an unlimited number of web sites on a single installation.
-    Installing OpenScholar is as easy as installing Drupal.
+* OpenScholar allows users to create genuine, feature-rich web sites on the fly in seconds.
+* OpenScholar is designed to host an unlimited number of web sites on a single installation.
+* Installing OpenScholar is as easy as installing Drupal.
 
 ## Why OpenScholar?
 
