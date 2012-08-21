@@ -17,7 +17,7 @@ content_first (formerly content_left)
 content_second (formerly content_right)
 
 content_bottom
-
+-----------------
 content
 
 sidebar_first (formerly left)
