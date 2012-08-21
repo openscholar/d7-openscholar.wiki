@@ -8,15 +8,20 @@ header_third (formerly header_right)
 
 menu_bar (formerly navbar)
 
-UNIQUE FRONTPAGE REGIONS
+**UNIQUE FRONTPAGE REGIONS**
+
 content_top
+
 content_first (formerly content_left)
+
 content_second (formerly content_right)
+
 content_bottom
 
 content
 
 sidebar_first (formerly left)
+
 sidebar_second (formerly right)
- 
+
 footer
