@@ -1,4 +1,4 @@
-[中文](https://github.com/openscholar/openscholar/wiki/主页)
+[简体中文](https://github.com/openscholar/openscholar/wiki/主页)
 ## OpenScholar: web site-creation package
 * full-featured
 * open-source
