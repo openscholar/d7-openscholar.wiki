@@ -25,6 +25,7 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 ### Administration
 
 * [[Site Administration Guide]]
+* [[OS Apps: Overview]]
 
 ### Recipes
 
