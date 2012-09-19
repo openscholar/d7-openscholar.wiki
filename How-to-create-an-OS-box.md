@@ -7,10 +7,10 @@ You will need:
 
 Directions
 
-1) Contribute a new class definition in /openscholar/modules/os/modules/os_boxes/plugins. To do so, first choose a new machine-readable name, then make a directory by that name, with a .inc file in that directory (see the plugins folder for these conventions).<br/><br/>The .inc file should look something like this:<br/>```
+1. Contribute a new class definition in /openscholar/modules/os/modules/os_boxes/plugins. To do so, first choose a new machine-readable name, then make a directory by that name, with a .inc file in that directory (see the plugins folder for these conventions).<br/><br/>The .inc file should look something like this:<br/>```
 class os_boxes_mybox extends os_boxes_default { ... }
 ```
 
-2) Include the new class in [os_boxes.plugins.inc](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_boxes/os_boxes.plugins.inc)
+2. Include the new class in [os_boxes.plugins.inc](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_boxes/os_boxes.plugins.inc)
 
-3) On your local environment, enable and disable a module to allow your site to detect the new plugin. You will see it appear at /admin/structure as a new box type.
+3. On your local environment, enable and disable a module to allow your site to detect the new plugin. You will see it appear at /admin/structure as a new box type.
