@@ -6,7 +6,10 @@ OpenScholar uses the [Migrate](http://drupal.org/project/migrate) module to impo
 2. Edit D7's settings.php.  Provide credentials to access the d6 database.  (Example provided in link in step 4).
 3. In D7, enable os_migrate.
 4. Configure os_migrate (admin/config/openscholar/os_migrate).
-4. 1.
+    - `Migration database` uses the name of the database from step 2
+    - `Files directory` is the path to your d6 installation.  When migrating files, this will be prepended to the path in the files table.  
+
+
 
 
 
