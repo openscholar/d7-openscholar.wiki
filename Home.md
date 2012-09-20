@@ -32,7 +32,7 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 
 * [How to create an OS App](https://github.com/openscholar/openscholar/wiki/How-to-create-an-os-app)
 * [How to create an OS Box](https://github.com/openscholar/openscholar/wiki/How-to-create-an-OS-box)
-* [Migrating OpenScholar from Drupal 6 to Drupal 7]
+* [[Migrating OpenScholar from Drupal 6 to Drupal 7]]
 
 ### Best Practices
 * [[Best Practice: Zend Studio Configuration]]
