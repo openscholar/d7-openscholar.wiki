@@ -16,3 +16,4 @@ OpenScholar uses the [Migrate](http://drupal.org/project/migrate) module to impo
 * Migration can be performed from admin/content/migrate or command line via drush.  
 * In theory you can migrate everything at once (check all tabs and import, or migrate-import --all) but there is a known bug in spaces overrides variables that prevents it from finishing, causing migrations that depend on space variables to fail to migrate.  Once spaces overrides variables have migrated, you need to ignore dependencies when migration the spaces_overrides group or use --force in drush.
 * There will be notices, warnings, and errors (oh my!).  There should not be any show stoppers (aside from the variables thing mentioned above).  
+* [Migration Issues](https://github.com/openscholar/openscholar/issues?labels=Migration&page=1&state=open)
