@@ -21,7 +21,7 @@ default:
         alias: openscholar
 ```
 
-Next we need to define a Drush alias. Create a ``aliases.drushrc.php`` typically located under ``~/.drush``. Make sure the uri and ``uri`` and ``root`` are pointing to the correct place.
+Next we need to define a Drush alias. Create a ``aliases.drushrc.php`` typically located under ``~/.drush``. Make sure the ``uri`` and ``root`` properties are pointing to the correct place.
 
 ```
 <?php
