@@ -25,5 +25,7 @@ OpenScholar uses the [Migrate](http://drupal.org/project/migrate) module to impo
 ## Further documentation (work in progress)
 
 [Known Issues](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_migrate/docs/known_issues.md)
+
 [Upgrading Instructions](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_migrate/docs/readme.md)
+
 [Development](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_migrate/docs/development.md)
