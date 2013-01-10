@@ -21,3 +21,9 @@ OpenScholar uses the [Migrate](http://drupal.org/project/migrate) module to impo
 ## Notes
 
 * OS Migration preserves user and node ids.  If you created nodes and users before migrating, you'll have id collisions.  Migrate first.
+
+## Further documentation (work in progress)
+
+[Known Issues](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_migrate/docs/known_issues.md)
+[Upgrading Instructions](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_migrate/docs/readme.md)
+[Development](https://github.com/openscholar/openscholar/blob/SCHOLAR-3-0/modules/os/modules/os_migrate/docs/development.md)
