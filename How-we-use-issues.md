@@ -13,17 +13,19 @@ Until an OPEN issue has one of the following statuses, it is still being determi
   - Developers add this status to all issues they are *currently working on*.
 * **Needs Review** (optional)
   - Means the code changes on this issue need to be reviewed by another person.
-  - Developers add this status to any issues with *significant changes, or possible side-effects*.
+  - Developers add this status to any issues with *significant changes, or possible side-effects*.***
 * **Needs QA**
   - Means the code needs to be tested by another person.
   - Developers add this status to all issues once they have *tested it works themselves*. 
 * **Fixed**
-  - Means the bugfix or feature is completed, but not deployed to all environments yet.
+  - Means the bugfix or feature is completed, but *not deployed to all environments yet*.
   - QA/Reviewers add this to issues when both "Needs QA" and "Needs review" are removed.
   - **Important**: Whenever a branch is deployed to a production environment, developers look through all their OPEN **fixed** issues in that branch, and update the issue to indicate in which environments it is live.
-  - **Fixed** issues remain OPEN until they have been deployed to ALL production environments.
+  - Only close **Fixed** issues once they have been deployed to ALL production environments.
 
-### Closed issues
+***Currently, most people do NOT re-assign to the reviewer or QA tester when the issue status changes. This might be a good idea.
+
+### CLOSED issues
 
 * Fixed
   - Means the bugfix or feature is available in all production environments.
