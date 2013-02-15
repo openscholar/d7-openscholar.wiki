@@ -41,11 +41,17 @@ If there is no "Fixed" status on a closed issue, it may not have been
 **RT** https://help.hmdc.harvard.edu/Ticket/Display.html?id=153532
 
 ## Other optional stuff
+
+#### Version
+Note: By default, all open tickets are in the 3.x (master/dev) branch.
+For hotfix or version-specific issues only, add the appropriate tag. 
+i.e. [version: 3.2]
+
+#### Reviewer
+i.e. @mpetrovic Review commits: acf089b6 ff0924e4
+
 #### QA tester
 i.e. @cfirth1005 QA
-
-#### **Reviewer**
-i.e. @mpetrovic Review
 
 #### QA Steps
 i.e. 
