@@ -41,18 +41,18 @@ If there is no "Fixed" status on a closed issue, it may not have been
 **RT** https://help.hmdc.harvard.edu/Ticket/Display.html?id=153532
 
 ## Other optional stuff
-* **QA tester**
+#### QA tester
 i.e. @cfirth1005 QA
 
-* **Reviewer**
+#### **Reviewer**
 i.e. @mpetrovic Review
 
-* QA Steps
+#### QA Steps
 i.e. 
 
 1. on latest 3.x branch, clear caches
 1. create a node
 1. **Test**: the node saves without an error.
 
-* **Pending** status
+#### Pending (status)
 i.e. [status: pending] cannot test until issue #1 is resolved.
