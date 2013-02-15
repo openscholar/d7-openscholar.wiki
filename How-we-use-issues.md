@@ -1,21 +1,27 @@
-## An issue's life cycle
+## What's an issue?
 
-### Open Tickets:
+An issue is usually either a bug report, or a new feature. A bug report means something should be working, but has stopped working in some way. A new feature means adding something that is currently impossible.
 
-* In dev
+In our (issue queue)[https://github.com/openscholar/openscholar/issues], you can easily browse OPEN and CLOSED issues.
+
+### OPEN issues:
+
+Until an OPEN issue has one of the following statuses, it is still being determined how to handle the bug report or feature request. Once a direction has been determined, an issue is assigned to a [contributor](https://github.com/openscholar/openscholar/contributors), added to a [milestone with a date](https://github.com/openscholar/openscholar/issues/milestones), and follows this life cycle:
+
+* **In dev**
   - Means the bug or feature requires more code before completed.
-  - Developers add this status to all issues they are currently working on.
-* Needs Review
+  - Developers add this status to all issues they are *currently working on*.
+* **Needs Review** (optional)
   - Means the code changes on this issue need to be reviewed by another person.
-  - Developers add this status to issues with significant changes, or possible side-effects.
-* Needs QA
+  - Developers add this status to any issues with *significant changes, or possible side-effects*.
+* **Needs QA**
   - Means the code needs to be tested by another person.
-  - Developers add this status to all issues once they have tested it works themselves. 
-* Fixed
-  - Means the bugfix or feature is completed, but not deployed to 
+  - Developers add this status to all issues once they have *tested it works themselves*. 
+* **Fixed**
+  - Means the bugfix or feature is completed, but not deployed to all environments yet.
   - QA/Reviewers add this to issues when both "Needs QA" and "Needs review" are removed.
-
-**Fixed** issues remain OPEN until they have been deployed to ALL production environments.
+  - **Important**: Whenever a branch is deployed to a production environment, developers look through all their OPEN **fixed** issues in that branch, and update the issue to indicate in which environments it is live.
+  - **Fixed** issues remain OPEN until they have been deployed to ALL production environments.
 
 ### Closed issues
 
@@ -36,4 +42,3 @@ If there is no "Fixed" status on a closed issue, it may not have been
 * QA i.e. 
 * QA Steps i.e.
 * Reviewer i.e.
-
