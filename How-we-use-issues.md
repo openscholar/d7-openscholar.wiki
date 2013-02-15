@@ -27,20 +27,32 @@ Until an OPEN issue has one of the following statuses, it is still being determi
 
 ### CLOSED issues
 
-* Fixed
+* **Fixed**
   - Means the bugfix or feature is available in all production environments.
 
 If there is no "Fixed" status on a closed issue, it may not have been 
 
 ## Additional Info
 
-* RT
+* **RT**
   - Means there is a Remedy Ticket for this issue, and requires following up.
   - RT owners add a link at the top of issue description like:
 
 **RT** https://help.hmdc.harvard.edu/Ticket/Display.html?id=153532
 
-## Optional Stuff
-* QA i.e. 
-* QA Steps i.e.
-* Reviewer i.e.
+## Other optional stuff
+* **QA tester**
+i.e. @cfirth1005 QA
+
+* **Reviewer**
+i.e. @mpetrovic Review
+
+* QA Steps
+i.e. 
+
+1. on latest 3.x branch, clear caches
+1. create a node
+1. **Test**: the node saves without an error.
+
+* **Pending** status
+i.e. [status: pending] cannot test until issue #1 is resolved.
