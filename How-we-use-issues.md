@@ -43,8 +43,8 @@ If there is no "Fixed" status on a closed issue, it may not have been
 ## Other optional stuff
 
 #### Version
-Note: By default, all open tickets are in the 3.x (master/dev) branch.
-For hotfix or version-specific issues only, add the appropriate tag. 
+Note: By default, all open tickets are in the 3.x (master/dev) branch.<br/>
+For hotfix or version-specific issues only, add the appropriate tag.<br/>
 i.e. [version: 3.2]
 
 #### Reviewer
