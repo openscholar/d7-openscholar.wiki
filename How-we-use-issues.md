@@ -37,6 +37,7 @@ If there is no "Fixed" status on a closed issue, it may not have been
 * **RT**
   - Means there is a Remedy Ticket for this issue, and requires following up.
   - RT owners add a link at the top of issue description like:
+  - **Important**: When closing a fixed ticket with the **RT** tag, the assignee should go to the ticket and follow up, or inform someone else to follow up and resolve the RT ticket. 
 
 **RT** https://help.hmdc.harvard.edu/Ticket/Display.html?id=153532
 
