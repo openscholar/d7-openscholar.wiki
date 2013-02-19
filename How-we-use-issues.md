@@ -8,6 +8,7 @@ In our [issue queue](https://github.com/openscholar/openscholar/issues), you can
 
 1. Anyone: **Search** existing issues before adding a new issue. Someone else may have already added a similar issue.
 1. Anyone: **Add** a new issue. If you have privileges to assign someone, assign new issues to @ferdi.
+1. Anyone: (Optional) **Write the Remedy Ticket ID number in the issue description if a user reported the issue in RT.
 1. Developer: **Tag** the issue with **[status: in dev]** when you begin dev work.
 1. Developer: **Work** on a local branch named the issue number, i.e. `git checkout -b 1243`.
 1. Developer: **Push** your local branch when it is ready for review, i.e. `git push -u origin 1243`.
@@ -18,6 +19,7 @@ In our [issue queue](https://github.com/openscholar/openscholar/issues), you can
 1. QA: **Test** the changes, and tag the issue with **[status: in dev]** if more work needed.
 1. QA: **Tag** the issue with **[status: fixed]**
 1. QA: **Close** the issue once verified on all production environments (at the end of a release).
+1. Anyone: If there was a Remedy Ticket ID number in the issue, follow up with the reporting user on RT.
 
 ### OPEN issues:
 
