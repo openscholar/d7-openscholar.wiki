@@ -10,14 +10,14 @@ In our [issue queue](https://github.com/openscholar/openscholar/issues), you can
 
 1. Anyone: **Search** existing issues before adding a new issue. Someone else may have already added a similar issue.
 1. Anyone: **Add** a new issue. If you have privileges to assign someone, assign new issues to @ferdi.
-1. Anyone: (Optional) **Write the Remedy Ticket ID number in the issue description if a user reported the issue in RT.
+1. Anyone: (Optional) **Write** the Remedy Ticket ID number in the issue description if a user reported the issue in RT.
 
 #### 2 Develop
 
 1. Developer: **Tag** the issue with **[status: in dev]** when you begin dev work.
 1. Developer: **Work** on a local branch named the issue number, i.e. `git checkout -b 1243`.
 1. Developer: **Push** your local branch when it is ready for review, i.e. `git push -u origin 1243`.
-1. Developer: On GitHub, **create a Pull Request** for your pushed branch, assign to @ferdi, and write the issue number in the new Pull Request's description. i.e. '#1243'
+1. Developer: On GitHub, **create a Pull Request** for your pushed branch, **write** the issue number in the new Pull Request's description. i.e. '#1243', and assign to @ferdi.
 1. Reviewer: **Review** code changes & provide feedback until good to merge.
 1. Reviewer: **Merge** the code.
 1. Developer: **Tag** the original issue with **[status: needs qa]** and provide steps.
