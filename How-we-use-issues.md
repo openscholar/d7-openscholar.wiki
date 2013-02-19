@@ -2,7 +2,7 @@
 
 An issue is usually either a bug report, or a new feature. A bug report means something should be working, but has stopped working in some way. A new feature means adding something that is currently impossible.
 
-In our (issue queue)[https://github.com/openscholar/openscholar/issues], you can easily browse OPEN and CLOSED issues.
+In our [issue queue](https://github.com/openscholar/openscholar/issues), you can easily browse OPEN and CLOSED issues.
 
 ### Workflow
 
