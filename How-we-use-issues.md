@@ -4,19 +4,33 @@ An issue is usually either a bug report, or a new feature. A bug report means so
 
 In our (issue queue)[https://github.com/openscholar/openscholar/issues], you can easily browse OPEN and CLOSED issues.
 
+### Workflow
+
+1. Anyone: **Search** existing issues before adding a new issue. Someone else may have already added a similar issue.
+1. Anyone: **Add** a new issue. If you have privileges to assign someone, assign new issues to @ferdi.
+1. Developer: **Tag** the issue with **[status: in dev]** when you begin dev work.
+1. Developer: **Work** on a local branch named the issue number, i.e. `git checkout -b 1243`.
+1. Developer: **Push** your local branch when it is ready for review, i.e. `git push -u origin 1243`.
+1. Developer: On GitHub, **create a Pull Request** for your pushed branch, assign to @ferdi, and write the issue number in the new Pull Request's description. i.e. '#1243'
+1. Reviewer: **Review** code changes & provide feedback until good to merge.
+1. Reviewer: **Merge** the code.
+1. Developer: **Tag** the original issue with **[status: needs qa]** and provide steps.
+1. QA: **Test** the changes, and tag the issue with **[status: in dev]** if more work needed.
+1. QA: **Tag** the issue with **[status: fixed]**
+1. QA: **Close** the issue once verified on all production environments (at the end of a release).
+
 ### OPEN issues:
 
 Until an OPEN issue has one of the following statuses, it is still being determined how to handle the bug report or feature request. Once a direction has been determined, an issue is assigned to a [contributor](https://github.com/openscholar/openscholar/contributors), added to a [milestone with a date](https://github.com/openscholar/openscholar/issues/milestones), and follows this life cycle:
 
 * **In dev**
   - Means the bug or feature requires more code before completed.
-  - Developers add this status to all issues they are *currently working on*.
-* **Needs Review** (optional)
-  - Means the code changes on this issue need to be reviewed by another person.
-  - Developers add this status to any issues with *significant changes, or possible side-effects*.***
+  - Developers create a local git branch named with the issue number.
+  - Developers create a Pull Request (PR) when code is ready to review & merge.
+  - **Important**: Write the issue number at the top of the PR description for easy reference.
 * **Needs QA**
-  - Means the code needs to be tested by another person.
-  - Developers add this status to all issues once they have *tested it works themselves*. 
+  - Means the code is merged into dev (3.x) and needs to be tested by another person.
+  - Reviewers add this status to all issues once the PR is merged. 
 * **Fixed**
   - Means the bugfix or feature is completed, but *not deployed to all environments yet*.
   - QA/Reviewers add this to issues when both "Needs QA" and "Needs review" are removed.
@@ -29,6 +43,9 @@ Until an OPEN issue has one of the following statuses, it is still being determi
 
 * **Fixed**
   - Means the bugfix or feature is available in all production environments.
+
+### OPEN Pull Requests
+  - Means the code changes have not been merged yet.
 
 If there is no "Fixed" status on a closed issue, it may not have been 
 
