@@ -1,0 +1,1 @@
+This page will describe the differences between single tenant and multi-tenant installations. Briefly, the difference appears to be whether you want your users to be able to create sites on their own?
