@@ -1,6 +1,6 @@
 Sometimes, you might want your custom App to contain a single instance of a block, pre-created when the user enables your app.
 
-## Note: Blocks != boxes
+## Note: blocks != boxes
 
 A box is a kind of "block factory", that allows a site to create many instances of a single type. In contrast, a each block you add following these instructions will provide a single, pre-created instance in each vsite's available widgets layout page in CP > Build > Layout.
 
