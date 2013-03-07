@@ -64,5 +64,5 @@ That's it! Once your app is enabled on this vsite, the block will become availab
 
 ## See also
 
-[[How to create an OS box]]
-[[How to create a context for an OS App]]
+* [[How to create an OS box]]
+* [[How to create a context for an OS App]]
