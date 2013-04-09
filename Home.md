@@ -20,6 +20,7 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 * IRC: freenode#openscholar
 * [@scholar_harvard](http://twitter.com/scholar_harvard)
 * Like us on [Facebook](http://www.facebook.com/openscholarplatform)
+* [[Development tools]]
 
 ## Tutorials
 
