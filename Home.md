@@ -39,3 +39,4 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 * [[Best Practice: Zend Studio Configuration]]
 * [[Best Practice: parent child entity relationships]]
 * [[Best Practice: Entity View Mode for flexible theming]]
+* [[Best Practice: How to get Behat tests running locally]]
