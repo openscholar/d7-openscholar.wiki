@@ -1,18 +1,24 @@
 How to get behat tests running locally
 
+1. Run the default installation script in your repository root.
+   `~$ cd $REPO && bash default.install.sh`
+
 1. Follow these instructions to install Composer PHP package manager:<br>
   https://github.com/composer/composer<br>
   Help for Mac OS X:<br>
   http://stackoverflow.com/questions/14437588/having-trouble-installing-composer
 
-2. Verify Composer works:<br>
+1. Verify Composer works:<br>
    `~$ composer about`
    
-2. Go to your behat directory inside the OpenScholar profile:<br>
+1. Go to your behat directory inside the OpenScholar profile:<br>
   `~$ cd docroot/profile/openscholar/behat`
-  
-3. Install the dependencies:<br>
+
+1. Install the dependencies:<br>
   `~$ composer install`
   
-4. Run the tests:<br>
+1. Set your Behat local settings (docroot and drush alias):<br>
+  `~$ cp behat.local.yml.example behat.local.yml && vim behat.local.yml`
+
+1. Run the tests:<br>
   `~$ bin/behat`
