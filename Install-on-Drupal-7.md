@@ -2,10 +2,12 @@
 ### 7.x-3.5 and greater (prebuilt)
 1. Download the latest version of OS from http://openscholar.harvard.edu/download
 1. Extract into your document root.
+
 ### 7.x-3.5 and greater (build yourself)
 1. Download the latest version of OS from https://github.com/openscholar/openscholar/tags (or git clone)
 1. Build openscholar by running ./scripts/build (drush required)
 1. Create symlink to or point your webserver at 'www'
+
 ### 7.x-3.0-4
 1. Download the current version of Drupal 7 (7.20 as of 2/20/13)<br/>e.g. http://drupal.org/project/drupal
 1. Go to the profiles directory in Drupal's docroot<br/>e.g. `cd {drupal root}/profiles`
