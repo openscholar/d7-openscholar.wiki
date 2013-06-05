@@ -13,7 +13,7 @@
 1. Go to the profiles directory in Drupal's docroot<br/>e.g. `cd {drupal root}/profiles`
 1. Download the latest version of OS from https://github.com/openscholar/openscholar/tags (or git clone)
 
-### Installing the profile
+## Installing the profile
 1. Install the *openscholar* profile for Drupal 7<br/>e.g. by visiting `/install.php` in your browser.
 1. Choose *Development* (not *Production Deployment*) during the install wizard.
 
