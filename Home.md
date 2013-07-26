@@ -4,9 +4,10 @@
 * open-source
 * designed for the academic community
 
-For a non-technical overview, see the [User Documentation](http://scholar.harvard.edu/help/os_help/User-Documentation)
+For general (non-developer) questions, please ask in our [Support Center](http://support.openscholar.harvard.edu) or [Community Forums](http://community.openscholar.harvard.edu)
 
 For developers, see the [glossary](https://github.com/openscholar/openscholar/wiki/Glossary).
+
 ## Getting Started
 
 1. [Install](https://github.com/openscholar/openscholar/wiki/Install) the Drupal profile ([Troubleshooting](https://github.com/openscholar/openscholar/wiki/Troubleshooting))
