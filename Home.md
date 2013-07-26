@@ -26,6 +26,7 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 
 ### Administration
 
+* [Customize the Harvard branding header and footer on HWPI themes](https://github.com/openscholar/openscholar/wiki/Customize-HWPI-theme-branding-regions)
 * [[Site Administration Guide]]
 * [[OS Apps Overview]]
 
