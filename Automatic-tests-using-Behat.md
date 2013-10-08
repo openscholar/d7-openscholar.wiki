@@ -1,6 +1,6 @@
-```
-git checkout behat
-cd behat
+```bash
+git clone https://github.com/openscholar/openscholar.git
+cd openscholar/openscholar/behat
 # Install composer
 curl -sk https://getcomposer.org/installer | php
 php composer.phar install
