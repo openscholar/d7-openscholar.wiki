@@ -17,12 +17,13 @@ cd www
 
 # Here you should modify the MySQL settings "root:root@localhost/os" so they will match your own.
 # Pattern: --db-url=mysql://{{MySQL Username}}:{{MySQL Password}}@{{MySQL Host}}/{{Database Name}}
-# You should also modify "http://local:8888/os_make" to be the URI to match your OpenScholar base domain URL.
+# You should also modify "http://localhost/os" to be your OpenScholar base domain URL.
 # Pattern: --uri={{Base URL}}
-drush si -y openscholar --account-pass=admin --db-url=mysql://root:root@localhost/os --uri=http://local:8888/os_make openscholar_flavor_form.os_profile_flavor=development openscholar_install_type.os_profile_type=vsite
+drush si -y openscholar --account-pass=admin --db-url=mysql://root:root@localhost/os --uri=http://localhost/os openscholar_flavor_form.os_profile_flavor=development openscholar_install_type.os_profile_type=vsite
 
-# 
-drush vset purl_base_domain 'http://localhost/openscholar/www'
+# Modify "http://localhost/os" to be your OpenScholar base domain URL.
+# Pattern: --uri={{Base URL}}
+drush vset purl_base_domain 'http://localhost/os'
 
 # This command migrates dummy content and is used for development and testing.
 drush en -y os_migrate_demo
