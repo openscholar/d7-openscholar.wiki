@@ -1,7 +1,10 @@
-Below an example of a shell script that allows you to build a project and install a _development_ OpenScholar installation.
 
-* ``copy default.install.sh install.sh``
-* Edit ``install.sh`` and change the mysql username and password, and
+
+Below is an example of a shell script that allows you to build a project and install a _development_ OpenScholar installation. Please note that this code is already a part of OpenScholar and there is no need to copy it again, it is the file default.install.sh which is located in the root of this git repository.
+
+##Preparation
+* Copy default.install.sh and name the copy install.sh ``cp default.install.sh install.sh``
+* Edit ``install.sh`` to replace the default settings with your own. Make sure you enter your own MySQL details and your base domain URL for OpenScholar, as explained below:
 
 ```
 #!/bin/bash
@@ -24,4 +27,10 @@ drush mi --all --user=1
 drush uli --uri=http://localhost/openscholar/www
 ```
 
-When you wish to re-build the profile (i.e. when there is a new release of OpenScholar) you can execute ``bash scripts/build.sh -y`` from the command line.
+##Re-building
+Re-building OpenScholar is important and should be done whenever you which to use a new OpenScholar release.
+
+When you wish to re-build the profile (i.e. when there is a new release of OpenScholar) you should execute from the command line the code below:
+```
+bash scripts/build.sh -y
+```
