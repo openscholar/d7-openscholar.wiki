@@ -12,7 +12,7 @@ Below is an example of a shell script that allows you to build a project and ins
 MYSQL_USERNAME = 'root'
 MYSQL_PASSWORD = '1234'
 MYSQL_HOST = 'localhost'
-MYSQL_DB_NAME = 'os'
+MYSQL_DB_NAME = 'openscholar'
 # Modify the URL below to match your OpenScholar base domain URL.
 BASE_DOMAIN_URL = 'http://localhost/openscholar'
 # Modify the login details below to be the desired login details for the Administrator account.
