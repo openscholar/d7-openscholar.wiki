@@ -2,7 +2,8 @@ Below is an example of a shell script that allows you to build a project and ins
 
 ##Building
 * Copy default.install.sh and name the copy install.sh ``cp default.install.sh install.sh``
-* Edit ``install.sh`` to replace the default settings with your own. Make sure you enter your own MySQL details and your base domain URL for OpenScholar.
+* Edit ``install.sh`` to replace the default settings with your own as explained in the comments below.
+* After saving install.sh with your changes, execute ``bash install.sh`` from the command line.
 
 ```
 #!/bin/bash
