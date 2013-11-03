@@ -26,7 +26,7 @@ drush uli --uri=http://localhost/openscholar/www
 ```
 
 ##Re-building
-Re-building OpenScholar is important and should be done whenever you which to use a new OpenScholar release.
+Re-building OpenScholar is important and should be done whenever you wish to use a new OpenScholar release.
 
 When you wish to re-build the profile (i.e. when there is a new release of OpenScholar), execute the code below from the command line:
 ```
