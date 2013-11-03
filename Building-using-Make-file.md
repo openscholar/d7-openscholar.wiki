@@ -22,7 +22,7 @@ cd www
 drush si -y openscholar --account-pass=admin --db-url=mysql://root:root@localhost/os --uri=http://localhost/os openscholar_flavor_form.os_profile_flavor=development openscholar_install_type.os_profile_type=vsite
 
 # Modify "http://localhost/os" to be your OpenScholar base domain URL.
-# Pattern: --uri={{Base URL}}
+# Pattern: drush vset purl_base_domain '{{Base URL}}'
 drush vset purl_base_domain 'http://localhost/os'
 
 # This command migrates dummy content and is used for development and testing.
