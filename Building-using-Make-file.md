@@ -15,7 +15,7 @@ bash scripts/build
 
 cd www
 
-# Here you should modify the MySQL settings "root:root@localhost/os" so they will match your own.
+# Modify the MySQL settings "root:root@localhost/os" so they will match your own.
 # Pattern: --db-url=mysql://{{MySQL Username}}:{{MySQL Password}}@{{MySQL Host}}/{{Database Name}}
 # You should also modify "http://localhost/os" to be your OpenScholar base domain URL.
 # Pattern: --uri={{Base URL}}
