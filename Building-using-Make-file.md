@@ -3,7 +3,7 @@ Below is an example of a shell script that allows you to build a project and ins
 ##Building
 * Copy default.install.sh and name the copy install.sh ``cp default.install.sh install.sh``
 * Edit ``install.sh`` to replace the default settings with your own as explained in the comments below.
-* To build OpenScholar after saving install.sh with your changes, execute ``bash install.sh`` from the command line.
+* After saving install.sh with your changes, to build OpenScholar execute the code ``bash install.sh`` from the command line.
 
 ```
 #!/bin/bash
