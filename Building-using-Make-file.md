@@ -1,4 +1,3 @@
-
 Below is an example of a shell script that allows you to build a project and install a _development_ OpenScholar installation. Please note that this code is already a part of OpenScholar and there is no need to copy it again, it is the file default.install.sh which is located in the root of this git repository.
 
 ##Building
@@ -29,7 +28,7 @@ drush uli --uri=http://localhost/openscholar/www
 ##Re-building
 Re-building OpenScholar is important and should be done whenever you which to use a new OpenScholar release.
 
-When you wish to re-build the profile (i.e. when there is a new release of OpenScholar) you should execute from the command line the code below:
+When you wish to re-build the profile (i.e. when there is a new release of OpenScholar), execute the code below from the command line:
 ```
 bash scripts/build.sh -y
 ```
