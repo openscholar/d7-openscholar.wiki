@@ -26,7 +26,7 @@ drush si -y openscholar --account-pass=admin --db-url=mysql://root:root@localhos
 # Pattern: drush vset purl_base_domain '{{Base URL}}'
 drush vset purl_base_domain 'http://localhost/os'
 
-# This command migrates dummy content and is used for development and testing.
+# This command migrates dummy content and is used for development and testing. Comment it out if you wish to have a clean OpenScholar installation.
 drush en -y os_migrate_demo
 
 drush mi --all --user=1
