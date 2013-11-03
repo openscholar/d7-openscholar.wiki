@@ -1,10 +1,9 @@
 
-
 Below is an example of a shell script that allows you to build a project and install a _development_ OpenScholar installation. Please note that this code is already a part of OpenScholar and there is no need to copy it again, it is the file default.install.sh which is located in the root of this git repository.
 
-##Preparation
+##Building
 * Copy default.install.sh and name the copy install.sh ``cp default.install.sh install.sh``
-* Edit ``install.sh`` to replace the default settings with your own. Make sure you enter your own MySQL details and your base domain URL for OpenScholar, as explained below:
+* Edit ``install.sh`` to replace the default settings with your own. Make sure you enter your own MySQL details and your base domain URL for OpenScholar.
 
 ```
 #!/bin/bash
