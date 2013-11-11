@@ -6,3 +6,4 @@ The control over blocks in a page can be done in Drupal through the Context modu
 1. On the next page press on the ``blocks`` link. This opens the current layout for the sitewide frontpage context, i.e. the set of blocks and their position for that page. After changes are made click ``save`` to save the layout.
 
 *Note:* Changing the layout and saving will change the layout but for the changes to persist you must export the changes made in the DB to code. This is done by pressing the ``export`` link in ``admin/structure/context``for the context you want to change. 
+See for example [this](https://github.com/openscholar/openscholar/blob/SCHOLAR-3.x/openscholar/modules/harvard/iqss_projects_front/iqss_projects_front.module#L7-L81) function that alters the default configuration in order to add custom blocks, as seen [here](http://scholar.harvard.edu/)
