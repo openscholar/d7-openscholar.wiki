@@ -4,6 +4,7 @@ Below is an example of a shell script that allows you to build a project and ins
 * Copy ``default.install.sh`` and name the copy ``install.sh``, by executing ``cp default.install.sh install.sh`` from the command line
 * Edit ``install.sh`` to replace the default settings with your own as explained in the comments of the code below
 * After saving ``install.sh`` with your changes, to build OpenScholar execute the code ``bash install.sh``
+* Note: The build may fail due to drush cache, so if it fails you may want to try and clear the cache before building again. Clear the cache completely by running the command ``sudo rm -rf ~/.drush/cache``.
 
 ```bash
 #!/bin/bash
