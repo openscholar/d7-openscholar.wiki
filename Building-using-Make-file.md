@@ -5,7 +5,7 @@ Below is an example of a shell script that allows you to build a project and ins
 * Edit ``install.sh`` to replace the default settings with your own as explained in the comments of the code below
 * After saving ``install.sh`` with your changes, to build OpenScholar execute the code ``bash install.sh``
 
-```
+```bash
 #!/bin/bash
 
 # Modify the MySQL settings below so they will match your own.
