@@ -1,5 +1,3 @@
-[create an anchor](#abc)
-
 A number of OpenScholar terms have a different meaning than common Drupal usage. When in doubt, check here!
 
 ### **Control Panel (CP)**
