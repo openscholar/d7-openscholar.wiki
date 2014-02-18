@@ -18,7 +18,8 @@ There are 3 default site-wide roles that are in use in OpenScholar. Unfortunatel
 
 The third role is "Content editor".
 
-TBD - support_expire (a.k.a "Support team").
+* TBD - support_expire (a.k.a "Support team").
+* When user creates a VSite they get the "vsite admin" role.
 
 ## For developers
 When developing for OpenScholar, and there is a need to add site-wide permission as a VSite permission, all you need to do is to implement "hook_og_permission()", add each permission, and add a special attribute "os_override" => TRUE. For example:
