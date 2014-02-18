@@ -18,7 +18,6 @@ There are 3 default site-wide roles that are in use in OpenScholar. Unfortunatel
 
 The third role is "Content editor".
 
-about the roles you can write about the "system roles" (vsite user; vsite admin; content editor)
 TBD - support_expire (a.k.a "Support team").
 
 ## For developers
