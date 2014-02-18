@@ -12,7 +12,14 @@ Each permission in this section **overrides** the same site-wide permission..
 Even if one of them is enabled as site-wide, it will be disabled if it is not enabled in the Vsite (and vice verse).
 
 ## Roles
-TBD
+There are 3 default site-wide roles that are in use in OpenScholar. Unfortunately, two roles has different site-wide name and VSite name:
+* "VSite admin" name in VSite level is "Administrator".
+* "VSite user" name in VSite level is "Basic member".
+
+The third role is "Content editor".
+
+about the roles you can write about the "system roles" (vsite user; vsite admin; content editor)
+TBD - support_expire (a.k.a "Support team").
 
 ## For developers
 When developing for OpenScholar, and there is a need to add site-wide permission as a VSite permission, all you need to do is to implement "hook_og_permission()", add each permission, and add a special attribute "os_override" => TRUE. For example:
