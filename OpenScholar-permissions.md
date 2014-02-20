@@ -1,5 +1,5 @@
 In OpenScholar there are two levels of permissions - site-wide permissions and VSite permissions.
-Site-wide permissions are like any Drupal site permissions, and controlled via admin/people/permissions.
+Site-wide permissions are like any Drupal site permissions, and controlled via ``admin/people/permissions``.
 
 VSite permissions are permissions defined per VSite via <vsite>/cp/users/permissions.
 In the VSite permissions the permissions are separated into applications (not into modules, as in the site-wide permissions), and will show only the enabled applications in the VSite.
@@ -24,7 +24,7 @@ The third role is "Content editor".
 ## For developers
 When developing for OpenScholar, and there is a need to add site-wide permission as a VSite permission, all you need to do is to implement "hook_og_permission()", add each permission, and add a special attribute "os_override" => TRUE. For example:
 
-```
+```php
 /**
  * Implements hook_og_permission().
  */
