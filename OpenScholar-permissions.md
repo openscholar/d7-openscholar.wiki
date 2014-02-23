@@ -20,7 +20,7 @@ The third role is "Content editor", and the fourth role is "Support team".
 
 Each role has its own default usage. As long as they are not being changed, this is how they being use:
 * "VSite admin" - full administration of the VSite. When creating a VSite the owner of it will automatically get this role.
-* "VSite user" - standard VSite user, who can read VSite content and create and manage their own content in the VSite.
+* "VSite user" - standard VSite user, who can read VSite content and create and manage their own content in the VSite, as well as edit and remove widgets in the layouts.
 * "Content editor" - user who can manage any content in the VSite.
 * "Support team" - special temporary role (details below).
 
