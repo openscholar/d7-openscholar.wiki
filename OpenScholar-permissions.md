@@ -17,7 +17,10 @@ There are 4 default site-wide roles that are in use in OpenScholar. Unfortunatel
 * "VSite user" name in VSite level is "Basic member".
 
 The third role is "Content editor", and the fourth role is "Support team".
+### Roles in `admin/people/permissions/roles`
 ![](https://drive.google.com/uc?export=view&id=0B1Jo60-u_mmwSVBwcXk1M05KVGc)
+
+### Roles in `<vsite>/cp/users/permissions`
 ![](https://drive.google.com/uc?export=view&id=0B1Jo60-u_mmwNUpVazl3S3NTZ0E)
 Each role has its own default usage. As long as they are not being changed, this is how they being use:
 * "VSite admin" - full administration of the VSite. When creating a VSite the owner of it will automatically get this role.
