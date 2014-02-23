@@ -5,7 +5,6 @@ VSite permissions are permissions defined per VSite via <vsite>/cp/users/permiss
 In the VSite permissions the permissions are separated into applications (not into modules, as in the site-wide permissions), and will show only the enabled applications in the VSite.
 
 ## General permissions
-![](https://drive.google.com/uc?export=view&id=0B1Jo60-u_mmwSVBwcXk1M05KVGc)
 The top section in the VSite permissions is the "General permissions" section, which is a duplication of parts of the site-wide permissions.
 
 Each permission in this section **overrides** the same site-wide permission..
@@ -18,6 +17,7 @@ There are 4 default site-wide roles that are in use in OpenScholar. Unfortunatel
 * "VSite user" name in VSite level is "Basic member".
 
 The third role is "Content editor", and the fourth role is "Support team".
+![](https://drive.google.com/uc?export=view&id=0B1Jo60-u_mmwSVBwcXk1M05KVGc)
 
 Each role has its own default usage. As long as they are not being changed, this is how they being use:
 * "VSite admin" - full administration of the VSite. When creating a VSite the owner of it will automatically get this role.
