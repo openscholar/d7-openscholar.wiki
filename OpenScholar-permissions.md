@@ -5,6 +5,7 @@ VSite permissions are permissions defined per VSite via <vsite>/cp/users/permiss
 In the VSite permissions the permissions are separated into applications (not into modules, as in the site-wide permissions), and will show only the enabled applications in the VSite.
 
 ## General permissions
+![](https://drive.google.com/uc?export=view&id=0B1Jo60-u_mmwSVBwcXk1M05KVGc)
 The top section in the VSite permissions is the "General permissions" section, which is a duplication of parts of the site-wide permissions.
 
 Each permission in this section **overrides** the same site-wide permission..
