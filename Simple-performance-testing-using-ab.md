@@ -9,6 +9,13 @@ When testing performance, it is also important not to just execute one request, 
 If you need to test an authenticated user you need to follow some steps (TBD) to make use of an existing session.<br/>
 If you test as an anonymous user, just make sure the caching for anonymous is disabled.<br/>
 
+## Command line
+```
+ab -n <requests> -c <concurrency> <URL>
+```
+Requests - number of requests to perform for the benchmarking session.<br>
+Concurrency - Number of multiple requests to perform at a time.<br>
+
 ## Simple example
 In this example we test performance of a calendar full of events, showing before/after performance of a performance fix.<br/>
 **Before:**
