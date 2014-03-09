@@ -10,7 +10,7 @@ If you need to test an authenticated user you need to follow some steps (TBD) to
 If you test as an anonymous user, just make sure the caching for anonymous is disabled.<br/>
 
 ## Simple example
-In this example we test performance of a calendar full of events, showing before/after performance of a performance fix.
+In this example we test performance of a calendar full of events, showing before/after performance of a performance fix.<br/>
 **Before:**
 ```
 $ ab -n 100 -c 5 http://localhost/openscholar/www/john/calendar
@@ -58,8 +58,7 @@ Percentage of the requests served within a certain time (ms)
   99%   9293
  100%   9293 (longest request)
 ```
-
-After
+**After:**<br/>
 ```
 carlos@Amir-work:/var/www/openscholar$ ab -n 100 -c 5 http://localhost/openscholar/www/john/calendar
 This is ApacheBench, Version 2.3 <$Revision: 655654 $>
@@ -106,3 +105,12 @@ Percentage of the requests served within a certain time (ms)
   99%  10137
  100%  10137 (longest request)
 ```
+
+## Calculation:
+To calculate the difference betweeen the tests you need to get the mean time per request.
+In our case the "before" result was 1565.805 ms and the "after" result was 1423.062 ms.
+Calculating the difference in percentage we do
+```
+(1565-1423) / 1565 * 100 =~ 9%
+```
+This means the performance is better in 9%.
