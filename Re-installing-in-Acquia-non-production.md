@@ -22,7 +22,7 @@ With those assumptions in mind, here's the full instructions:
 1. Run `drush rr && drush cc all` in the production environment
 1. Verify that the purl_base_domain variable matches the production URL.
 1. As above, verify that Clean URLs and site registration both work.
-1. Verify in /admin/people/permissions that the correct roles have access to create sites.*
+1. Verify in /admin/people/permissions that the correct roles have access to create sites.\*
 1. Done!
 
 * Note: For our demo install, we modify default install permissions to allow anonymous users to "create new", "edit own" and "delete own" for each of "Department site", "Personal site" and "Project site" content types.
