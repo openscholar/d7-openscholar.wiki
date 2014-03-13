@@ -9,23 +9,26 @@ When adding blocks into presets, we want to add it just for certain pages (or ot
 Get into `admin/structure/context` to find the context you want to use. Look into the conditions of the context to verify this is what you need, and remember the context machine name (for example, `blog_blog` is the context for blog-related context).
 
 ## Step 2:
-Via the context UI add the block you want to it, and use the 'export' link to see how the block suppose to be.<br/>
-For example:<br/>
+Via the context UI add the block you want to it, and use the 'export' link to see how the block suppose to be.
+For example:
+
+```php
+'views-os_blog-block' => array(
+  'module' => 'views',
+  'delta' => 'os_blog-block',
+  'region' => 'sidebar_second',
+  'weight' => '-8',
+),
 ```
-      'views-os_blog-block' => array(
-        'module' => 'views',
-        'delta' => 'os_blog-block',
-        'region' => 'sidebar_second',
-        'weight' => '-8',
-      ),
-```
-Save this block for next step.<br/>
+
+Save this block for next step.
 
 ## Step 3:
 The block needs to be added to the spaces preset object in a certain format.<br/>
 In the "value" section it should be added to the `context` part, using the key `<context name>:reaction:block`, into the 'blocks' value.<br/>
-For example:<br/>
-```
+For example:
+
+```php
 'blog_blog' => array(
   'blocks' => array(
      'views-os_blog-block' => array(
