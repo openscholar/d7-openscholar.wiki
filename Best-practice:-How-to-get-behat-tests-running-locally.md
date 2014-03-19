@@ -12,7 +12,7 @@ How to get behat tests running locally
    `~$ composer about`
    
 1. Go to your behat directory inside the OpenScholar profile:<br>
-  `~$ cd docroot/profile/openscholar/behat`
+  `~$ cd docroot/profiles/openscholar/behat`
 
 1. Install the dependencies:<br>
   `~$ composer install`
