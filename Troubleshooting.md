@@ -6,12 +6,21 @@ memory_limit = 128M ; or higher
 ```
 it's necessary to give more run time to the server and php changing also the following values
 
+```
 max_execution_time = 300
+```
+
+make sure your my.cnf mysql settings have 50M or greater for max packet size:
+
+```
+max_packet_size=50M
+``
 
 and in apache httpd.conf
 
+```
 Timeout 180
-
+```
 ...and then restart your server!
 
 After the installation return to the default values because DOS attack may freeze your server.
