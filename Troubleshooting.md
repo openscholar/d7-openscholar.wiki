@@ -2,7 +2,7 @@
 ### Solution:
 Make sure your php.ini file has
 ```yaml
-memory_limit = 128M ; or higher
+memory_limit = 256M ; or higher
 ```
 it's necessary to give more run time to the server and php changing also the following values
 
