@@ -13,7 +13,7 @@ max_execution_time = 300
 make sure your my.cnf mysql settings have 50M or greater for max packet size:
 
 ```
-max_packet_size=50M
+max_allowed_packet=50M
 ```
 
 and in apache httpd.conf
