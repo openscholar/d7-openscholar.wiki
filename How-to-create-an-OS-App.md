@@ -10,7 +10,7 @@ After you have [[installed|install]] OpenScholar:
 1. Add [[reactions|How to add reactions to an OS App context]] to context
 1. [[Create a Features module|How to create an OS App feature module]]
 1. Add [[all the above components and some variables|OS App Features components]].
-1. Add these two lines to the bottom of the info file:
+1. Add these two lines to the bottom of the info file:<br>
   `spaces[types][] = og`
   `spaces[types][] = site`
 
