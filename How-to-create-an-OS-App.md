@@ -11,10 +11,8 @@ After you have [[installed|install]] OpenScholar:
 1. [[Create a Features module|How to create an OS App feature module]]
 1. Add [[all the above components and some variables|OS App Features components]].
 1. Add these two lines to the bottom of the info file:
-   ```yaml
-   spaces[types][] = og
-   spaces[types][] = site
-   ```
+  `spaces[types][] = og`
+  `spaces[types][] = site`
 
 ## See also
 * [[OS Apps]]
