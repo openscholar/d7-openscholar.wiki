@@ -18,16 +18,17 @@ For example: "You should be brought back to the menu configuration and shown the
 
 For issues which you would like to contribute or which you have been assigned, you should: 
 * Mark the issue 'status: in dev' when you start working on it
+* If the issue is missing requirements or need more specifications, mark is as 'status : needs specifications'
 * Create a separate branch off of the root branch (SCHOLAR-3.x).  The branch should be named with the issue number first followed by some short descriptive text. ex. (2342-menu-fatal)
-* When your branch is ready for review, you should [create a PR](https://github.com/openscholar/openscholar/pulls) for your branch against SCHOLAR-3.x
+* When your branch is ready for review, [create a PR](https://github.com/openscholar/openscholar/pulls) for the branch against SCHOLAR-3.x
 * The behat test cases should be updated to match the changes made to the code
-* Once development is complete, the code should be checked in
+* Once development is complete, the code should be checked in into the branch
 * This will initiate automated tests and once the tests pass, the issue should be marked as 'status: needs review'
 to flag it for code review
 * Feedback to the code review will be made in the PR itself
-* It will either be marked back in dev if there are issues, or changed to 'status: needs qa'
-* The issue will then be marked back in dev if it fails QA. Comments after QA will be added to the issue in github. If it passes QA, the status will be changed to 'status: fixed'
-* After it is fixed and passing tests, the PR will be merged into the dev branch.
+* It will either be marked back as 'status: in dev' if there are issues, or changed to 'status: needs qa'
+* The issue will then be marked back as 'status: in dev' if it fails QA. Comments after QA will be added to the issue in github. If it passes QA, the status will be changed to 'status: fixed'
+* After it is fixed and passing tests, the PR will be merged into the dev branch and the issue will be closed.
 
 ## For users without access to the repository
 The process is similar to above, however instead of creating a separate branch you will clone the entire repository.  When your changes are ready you will submit a PR with your cloned repo.  Tests will be run on your behalf by an OpenScholar developer.
