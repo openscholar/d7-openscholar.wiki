@@ -17,7 +17,7 @@ For example: "You should be brought back to the menu configuration and shown the
 ### If you are a member of the OpenScholar organization
 
 For issues which you would like to contribute or which you have been assigned, you should: 
-* Mark the issue 'status: in dev' when you start working on it
+* Mark the issue 'status: in dev' when development starts
 * If the issue is missing requirements or need more specifications, mark is as 'status : needs specifications'
 * Create a separate branch off of the root branch (SCHOLAR-3.x).  The branch should be named with the issue number first followed by some short descriptive text. ex. (2342-menu-fatal)
 * The behat test cases should be updated to match the changes made to the code
