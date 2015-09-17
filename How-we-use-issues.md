@@ -4,7 +4,8 @@ An issue is usually either a bug report, or a new feature. A bug report means so
 
 In our [issue queue](https://github.com/openscholar/openscholar/issues), you can easily browse OPEN and CLOSED issues.
 
-### Workflow - Deprecated Please see - [Developing for Openscholar](Updated Workflow)
+### Workflow
+### Deprecated Please see - [Updated Workflow](Developing for Openscholar)
 
 #### 1 Add
 
