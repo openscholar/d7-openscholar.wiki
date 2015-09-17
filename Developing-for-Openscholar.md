@@ -23,9 +23,9 @@ For issues which you would like to contribute or which you have been assigned, y
 * The behat test cases should be updated to match the changes made to the code
 * Once development is complete, the code should be checked in into the branch
 * When your branch is ready for review, [create a PR](https://github.com/openscholar/openscholar/pulls) for the branch against SCHOLAR-3.x
-* This will initiate automated tests and once the tests pass, the issue should be marked as 'status: needs review'
-to flag it for code review
-* Feedback to the code review will be made in the PR itself
+* This will initiate automated tests and the issue should be marked as 'status: needs review'
+to flag it for code review.
+* Feedback to the code review will be made in the PR itself, and it will be put back into dev if tests fail
 * It will either be marked back as 'status: in dev' if there are issues, or changed to 'status: needs qa'
 * The issue will then be marked back as 'status: in dev' if it fails QA. Comments after QA will be added to the issue in github. If it passes QA, the status will be changed to 'status: fixed'
 * After it is fixed and passing tests, the PR will be merged into the dev branch and the issue will be closed.
