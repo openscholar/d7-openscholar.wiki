@@ -17,7 +17,7 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 
 ## Get Involved
 
-* [Issues (Github)](https://github.com/openscholar/openscholar/issues) **PLEASE READ** [[How we use issues]]
+* [Issues (Github)](https://github.com/openscholar/openscholar/issues) **PLEASE READ** [[Developing for Openscholar]]
 * IRC: freenode#openscholar
 * [@OpenScholarApp](http://twitter.com/OpenScholarApp)
 * Like us on [Facebook](http://www.facebook.com/openscholarplatform)
