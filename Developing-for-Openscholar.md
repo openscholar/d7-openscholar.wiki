@@ -20,9 +20,9 @@ For issues which you would like to contribute or which you have been assigned, y
 * Mark the issue 'status: in dev' when you start working on it
 * If the issue is missing requirements or need more specifications, mark is as 'status : needs specifications'
 * Create a separate branch off of the root branch (SCHOLAR-3.x).  The branch should be named with the issue number first followed by some short descriptive text. ex. (2342-menu-fatal)
-* When your branch is ready for review, [create a PR](https://github.com/openscholar/openscholar/pulls) for the branch against SCHOLAR-3.x
 * The behat test cases should be updated to match the changes made to the code
 * Once development is complete, the code should be checked in into the branch
+* When your branch is ready for review, [create a PR](https://github.com/openscholar/openscholar/pulls) for the branch against SCHOLAR-3.x
 * This will initiate automated tests and once the tests pass, the issue should be marked as 'status: needs review'
 to flag it for code review
 * Feedback to the code review will be made in the PR itself
