@@ -1,14 +1,14 @@
 ## Creating a issue
 
-**Context:** explain the conditions which led you to write this issue.
+**Context:** Explain the conditions which led you to write this issue.
 
 For example: "When adding a menu entry in the newest version of OpenScholar 3.23 I get redirected to the homepage."
 
-**Problem or idea:** the context should lead to something, an idea or a problem that you’re facing.
+**Problem or idea:** The context should lead to something, an idea or a problem that you’re facing.
 
 For example: "We have no way of telling if the menu entry was added correctly."
 
-**Solution or next step:** this where you move forward. You can engage others, leave for further investigation, or propose a plan.  
+**Solution or next step:** This where you move forward. You can engage others, leave for further investigation, or propose a plan.  
 
 For example: "You should be brought back to the menu configuration and shown the new menu entry in the menu."
 
