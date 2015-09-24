@@ -23,6 +23,7 @@ For issues which you would like to contribute or which you have been assigned, y
 * The behat test cases should be updated to match the changes made to the code
 * Once development is complete, the code should be checked in into the branch
 * When your branch is ready for review, [create a PR](https://github.com/openscholar/openscholar/pulls) for the branch against SCHOLAR-3.x
+* Add a comment in the PR with the #[IssueNumber] so that it links back to the issue
 * This will initiate automated tests and the issue should be marked as 'status: needs review'
 to flag it for code review.
 * Feedback to the code review will be made in the PR itself, and it will be put back into dev if tests fail
