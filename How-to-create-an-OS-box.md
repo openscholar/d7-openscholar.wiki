@@ -1,4 +1,4 @@
-[Boxes](http://drupal.org/project/boxes) are a way to store block content as a site configuration, not as content. There are many advantages to using boxes, and their easy to implement yourself! The [os_boxes](https://github.com/openscholar/openscholar/tree/SCHOLAR-3-0/modules/os/modules/os_boxes) module integrates boxes with OpenScholar, allowing each site to configure blocks individually as a part of spaces features.
+[Boxes](http://drupal.org/project/boxes) are a way to store block content as a site configuration, not as content. There are many advantages to using boxes, and they are easy to implement yourself! The [os_boxes](https://github.com/openscholar/openscholar/tree/SCHOLAR-3-0/modules/os/modules/os_boxes) module integrates boxes with OpenScholar, allowing each site to configure blocks individually as a part of spaces features.
 
 You will need:
 
