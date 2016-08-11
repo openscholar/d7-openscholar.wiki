@@ -31,7 +31,11 @@ Multiple rows, 1 bad row: validation error (nothing imported)
 
 ## Presentations
 
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
+
 ## Publications
+
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Feeds
 
@@ -39,6 +43,7 @@ Import incorrectly reports success, but feeds are not displaying at host/vsite/f
 
 ## Blog
 
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Class
 
@@ -54,17 +59,24 @@ Multiple rows, 1 bad row: validation error (nothing imported)
 
 ## Media_gallery
 
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## News
 
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Page
 
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Person
 
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Presentation
 
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Software_project
+
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
