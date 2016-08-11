@@ -5,7 +5,7 @@
 | Events             | x                                     |
 | Classes            |                                       |
 | Presentations      |                                       |
-| Publications       |                                       |
+| Publications       | ?                                     |
 | Feeds              | x                                     |
 | Blog               |                                       |
 | Class              |                                       |
@@ -20,51 +20,51 @@
 
 # Notes
 
-Events
+## Events
 
-  * Multiple rows, 1 bad row: import incorrectly reports success of all rows (!), no roll back
-  * Single row, 1 bad row: import incorrectly reports success of all rows (!), no rollback
+Multiple rows, 1 bad row: import incorrectly reports success of all rows (!), no roll back
+Single row, 1 bad row: import incorrectly reports success of all rows (!), no rollback
 
-Classes
+## Classes
 
-  * Multiple rows, 1 bad row: validation error (nothing imported)
+Multiple rows, 1 bad row: validation error (nothing imported)
 
-Presentations
+## Presentations
 
-Publications
+## Publications
 
-Feeds
+## Feeds
 
-  * Import incorrectly reports success, but feeds are not displaying at host/vsite/feeds!
+Import incorrectly reports success, but feeds are not displaying at host/vsite/feeds!
 
-Blog
-
-
-Class
-
-  * Multiple rows, 1 bad row: validation error (nothing imported)
-
-Faq
-
-  * Multiple rows, 1 bad row: validation error (nothing imported)
-
-Link
-
-  * Multiple rows, 1 bad row: validation error (nothing imported)
-
-Media_gallery
+## Blog
 
 
-News
+## Class
+
+Multiple rows, 1 bad row: validation error (nothing imported)
+
+## Faq
+
+Multiple rows, 1 bad row: validation error (nothing imported)
+
+## Link
+
+Multiple rows, 1 bad row: validation error (nothing imported)
+
+## Media_gallery
 
 
-Page
+## News
 
 
-Person
+## Page
 
 
-Presentation
+## Person
 
 
-Software_project
+## Presentation
+
+
+## Software_project
