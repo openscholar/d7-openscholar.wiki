@@ -27,7 +27,7 @@ Single row, 1 bad row: import incorrectly reports success of all rows (!), no ro
 
 ## Classes
 
-Multiple rows, 1 bad row: validation error (nothing imported)
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Presentations
 
@@ -39,7 +39,7 @@ Need templates for testing.
 
 ## Feeds
 
-Import incorrectly reports success, but feeds are not displaying at host/vsite/feeds!
+Import incorrectly reports success, but reportedly imported feeds are not displaying at `host/vsite/feeds`.
 
 ## Blog
 
@@ -47,15 +47,15 @@ Validation errors indicating malformed CSV field(s) prevent any database inserts
 
 ## Class
 
-Multiple rows, 1 bad row: validation error (nothing imported)
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Faq
 
-Multiple rows, 1 bad row: validation error (nothing imported)
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Link
 
-Multiple rows, 1 bad row: validation error (nothing imported)
+Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
 
 ## Media_gallery
 
