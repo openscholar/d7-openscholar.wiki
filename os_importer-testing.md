@@ -35,7 +35,7 @@ Validation errors indicating malformed CSV field(s) prevent any database inserts
 
 ## Publications
 
-Validation errors indicating malformed CSV field(s) prevent any database inserts from taking place.  
+Need templates for testing.
 
 ## Feeds
 
