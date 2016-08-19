@@ -1,22 +1,27 @@
 # Testing
 
-| App                | Reports success despite partially failed import |
-|--------------------|---------------------------------------|
-| Events             | x                                     |
-| Classes            |                                       |
-| Presentations      |                                       |
-| Publications       | ?                                     |
-| Feeds              | x                                     |
-| Blog               |                                       |
-| Class              |                                       |
-| Faq                |                                       |
-| Link               |                                       |
-| Media_gallery      |                                       |
-| News               |                                       |
-| Page               |                                       |
-| Person             |                                       |
-| Presentation       |                                       |
-| Software_project   |                                       |
+| os-importer type | Date validation | Extended ASCII | Required field empty | max_filesize overflow |
+|---------------|--------------|-------------|------------------|--------------------|
+| Blog             | fail            | pass           | pass                 | ?                     |
+| Event            | fail            | pass           | pass                 | ?                     |
+| Publication      | ?               | ?              | ?                    | ?                     |
+| Classes          |                 |                |                      |                       |
+| Presentations    |                 |                |                      |                       |
+| Feeds            |                 |                |                      |                       |
+| Blog             |                 |                |                      |                       |
+| Class            |                 |                |                      |                       |
+| Faq              |                 |                |                      |                       |
+| Link             |                 |                |                      |                       |
+| Media_gallery    |                 |                |                      |                       |
+| News             |                 |                |                      |                       |
+| Page             |                 |                |                      |                       |
+| Person           |                 |                |                      |                       |
+| Presentation     |                 |                |                      |                       |
+| Software_project |                 |                |                      |                       |
+
+- *Pass* = validation performed, no partial import failure
+- *Fail* = No validation performed, or possible partial import failure
+- *Extended ASCII* = € ‚ ƒ „ … † ‡ ˆ ‰ Š ‹ Œ Ž ‘ ’ “ ” • – — ˜ ™ š › œ ž Ÿ ¡ ¢ £ ¤ ¥ ¦ § ¨ © ª « ¬ ® ¯ ° ± ² ³ ´ µ ¶ · ¸ ¹ º » ¼ ½ ¾ ¿ À Á Â Ã Ä Å Æ Ç È É Ê Ë Ì Í Î Ï Ð Ñ Ò Ó Ô Õ Ö × Ø Ù Ú Û Ü Ý Þ ß à á â ã ä å æ ç è é ê ë ì í î ï ð ñ ò ó ô õ ö ÷ ø ù ú û ü ý þ ÿ
 
 # Notes
 
