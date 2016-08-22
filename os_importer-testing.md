@@ -3,24 +3,26 @@
 
 
 
-| os-importer type | Date validation | Extended ASCII | Required field empty | max_filesize overflow |
-|------------------|-----------------|----------------|----------------------|-----------------------|
-| Blog             | fail            | pass           | pass                 | pass                  |
-| Event            | fail            | pass           | pass                 | pass                  |
-| Publication      | ?               | ?              | ?                    | ?                     |
-| Classes          | pass            |                | pass                 | pass                  |
-| Presentations    | pass            | pass           | pass                 | pass                  |
-| Feeds            |                 |                |                      |                       |
-| Blog             | n/a             | pass           | pass                 | pass                  |
-| Class            | n/a             | pass           | pass                 | pass                  |
-| Faq              | n/a             | pass           | pass                 | pass                  |
-| Link             | n/a             | pass           | pass                 | pass                  |
-| Media_gallery    | n/a             | pass           | pass                 | pass                  |
-| News             |                 | pass           | pass                 | pass                  |
-| Page             | n/a             | pass           | pass                 | pass                  |
-| Person           | n/a             |                |                      |                       |
-| Presentation     | n/a             | pass           | pass                 | pass                  |
-| Software_project | n/a             | pass           | pass                 | pass                  |
+| os-importer type | Date validation | Extended ASCII | Required field empty | max_filesize overflow | File attachment       |
+|------------------|-----------------|----------------|----------------------|-----------------------|-----------------------|
+| Blog             | fail            | pass           | pass                 | pass                  |                       |
+| Event            | fail            | pass           | pass                 | pass                  |                       |
+| Publication      | ?               | ?              | ?                    | ?                     |                       |
+| Classes          | pass            |                | pass                 | pass                  | fail                  |
+| Presentations    | pass            | pass           | pass                 | pass                  |                       |
+| Feeds            |                 |                |                      |                       |                       |
+| Blog             | n/a             | pass           | pass                 | pass                  |                       |
+| Class            | n/a             | pass           | pass                 | pass                  |                       |
+| Faq              | n/a             | pass           | pass                 | pass                  |                       |
+| Link             | n/a             | pass           | pass                 | pass                  |                       |
+| Media_gallery    | n/a             | pass           | pass                 | pass                  |                       |
+| News             |                 | pass           | pass                 | pass                  |                       |
+| Page             | n/a             | pass           | pass                 | pass                  |                       |
+| Person           | n/a             |                |                      |                       |                       |
+| Presentation     | n/a             | pass           | pass                 | pass                  |                       |
+| Software_project | n/a             | pass           | pass                 | pass                  |                       |
+
+
 
 - *Pass* = validation performed, no partial import failure
 - *Fail* = No validation performed, or possible partial import failure
