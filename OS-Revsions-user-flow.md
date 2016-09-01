@@ -8,7 +8,7 @@
 ![](http://hwpi.harvard.edu/files/rsatest/files/page-view.png)
 ## User sees list of revisions for node ##
 ![](http://hwpi.harvard.edu/files/rsatest/files/revisions-list.png)
-## Modal if user selects a revision to revert to ##
+## Modal if user selects a revision to revert to previous revision ##
 ![](http://hwpi.harvard.edu/files/rsatest/files/revert-modal.png)
 ## Modal if user selects a revision to delete ##
 ![](http://hwpi.harvard.edu/files/rsatest/files/delete-modal.png)
