@@ -12,3 +12,5 @@
 ![](http://hwpi.harvard.edu/files/rsatest/files/revert-modal.png)
 ## Modal if user selects a revision to delete ##
 ![](http://hwpi.harvard.edu/files/rsatest/files/delete-modal.png)
+## If user has selected to create a new revision when there are already the max number of revisions ##
+![](http://hwpi.harvard.edu/files/rsatest/files/revision-confirm.png)
