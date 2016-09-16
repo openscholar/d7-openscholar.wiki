@@ -10,6 +10,8 @@
 ![](http://hwpi.harvard.edu/files/rsatest/files/revisions-list.png)
 ## Modal if user selects a revision to revert to previous revision ##
 ![](http://hwpi.harvard.edu/files/rsatest/files/revert-modal.png)
+## List of revisions after a revert to previous revision ##
+![](http://hwpi.harvard.edu/files/rsatest/files/revisions-list-after-revert.png)
 ## Modal if user selects a revision to delete ##
 ![](http://hwpi.harvard.edu/files/rsatest/files/delete-modal.png)
 ## If user has selected to create a new revision when there are already the max number of revisions ##
