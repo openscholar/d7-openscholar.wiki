@@ -16,3 +16,6 @@
 ![](http://hwpi.harvard.edu/files/rsatest/files/delete-modal.png)
 ## If user has selected to create a new revision when there are already the max number of revisions ##
 ![](http://hwpi.harvard.edu/files/rsatest/files/revision-confirm.png)
+
+## Changes suggested
+![](https://docs.google.com/document/d/14CALJ_-wOvk1JVCmc8xOXjqYSFsL5HzK4eCjfu4tBdk/edit#)
