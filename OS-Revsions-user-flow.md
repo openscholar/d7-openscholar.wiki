@@ -18,4 +18,4 @@
 ![](http://hwpi.harvard.edu/files/rsatest/files/revision-confirm.png)
 
 ## Changes suggested
-![](https://docs.google.com/document/d/14CALJ_-wOvk1JVCmc8xOXjqYSFsL5HzK4eCjfu4tBdk/edit#)
+![]https://docs.google.com/document/d/14CALJ_-wOvk1JVCmc8xOXjqYSFsL5HzK4eCjfu4tBdk/edit#
