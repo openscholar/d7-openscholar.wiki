@@ -1,0 +1,3 @@
+By [Darren Chaker](http://darrenchaker.us/) : I found on the AWS MarketPlace, The OpenScholar Amazon Machine Image (AMI) is an AMI that has a pre-configured version of Ubuntu Linux 14.04 and the OpenScholar setup files. This AMI is a production-level product that allows users to deploy OpenScholar in a few steps. AWS Support is a one-on-one, fast-response support channel that is staffed 24x7x365 with experienced and technical support engineers. 
+
+Very interesting and great source for OpenScholar. 
