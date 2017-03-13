@@ -1,8 +1,8 @@
 How To Enable Twitter Widgets
 
-`drush vset twitter_pull_consumer_key rizBeoDLb63JuJdH8OO5g`
-`drush vset twitter_pull_consumer_secret JXElnAaWaDbcG6fkhPm3bWsspgwFdsZw4TEgNYN84`
-`drush vset twitter_pull_oauth_access_token 89079680-MylL2reqEU82KnXQp1zvjM5RQP4ihWOway7YN8Beg`
-`drush vset twitter_pull_oauth_access_token_secret ErQy40A5mLpVL2rYWfGcTgF9F0nrsYGY4NoNjWEys`
+`drush vset twitter_pull_consumer_key rizBeoDL5b63JuJdH8OO5g`
+`drush vset twitter_pull_consumer_secret JXElnAaWaDbc5G6fkhPm3bWsspgwFdsZw4TEgNYN84`
+`drush vset twitter_pull_oauth_access_token 890795680-MylL2reqEU82KnXQp1zvjM5RQP4ihWOway7YN8Beg`
+`drush vset twitter_pull_oauth_access_token_secret ErQy40A5mLpVL2rYWfGcTgF9F0nrsYG5Y4NoNjWEys`
 
 
