@@ -1,5 +1,7 @@
 How To Enable Twitter Widgets
 
+Example twitter_pull vars:
+
 ```
 drush vset twitter_pull_consumer_key rizBeoDL5b63JuJdH8OO5g
 drush vset twitter_pull_consumer_secret JXElnAaWaDbc5G6fkhPm3bWsspgwFdsZw4TEgNYN84
