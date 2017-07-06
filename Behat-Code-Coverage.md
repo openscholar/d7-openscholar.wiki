@@ -9,3 +9,7 @@ Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLA
 ## Function Coverage
 
 [to be completed]
+
+## Collected data
+
+Function and file trace files: https://drive.google.com/file/d/0BySxPAtKBR8WVm1YcWJSdFFoYk0/view?usp=sharing
