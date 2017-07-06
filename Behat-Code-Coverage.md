@@ -4,4 +4,8 @@ Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLA
 
 ## File Coverage
 
+[to be completed]
+
 ## Function Coverage
+
+[to be completed]
