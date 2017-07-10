@@ -28,17 +28,21 @@ sqlite> SELECT count(*) FROM functions_in_openscholar_codebase t2_ WHERE t2_.fna
 
 ### File Coverage
 
+```sql
 sqlite> SELECT count(*) FROM files_run_in_behat_tests; 
 370
 sqlite> SELECT count(*) FROM files_in_openscholar_codebase; 
 10167
+```
 
 ### OS File Coverage
 
+```sql
 sqlite> SELECT count(*) FROM files_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
 12
 sqlite> SELECT count(*) FROM files_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
 560
+```
 
 ## File Coverage Details
 
