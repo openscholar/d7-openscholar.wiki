@@ -6,32 +6,30 @@ Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLA
 
 ### Function Coverage
 
-53 / 1897 = 2.793%
-
 ```sql
-sqlite> SELECT count(*) FROM functions_run_in_behat_tests; 
+SELECT count(*) FROM functions_run_in_behat_tests; 
 658
-sqlite> SELECT count(*) FROM functions_in_openscholar_codebase; 
+SELECT count(*) FROM functions_in_openscholar_codebase; 
 27024
 ```
+658 / 27024 = 2.435%
 
 ### OS Function Coverage
 
 ```sql
-sqlite> SELECT count(*) FROM functions_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+SELECT count(*) FROM functions_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
 53
-sqlite> SELECT count(*) FROM functions_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+SELECT count(*) FROM functions_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
 1897
 ```
-
-658 / 27024 = 2.435%
+53 / 1897 = 2.793%
 
 ### File Coverage
 
 ```sql
-sqlite> SELECT count(*) FROM files_run_in_behat_tests; 
+SELECT count(*) FROM files_run_in_behat_tests; 
 370
-sqlite> SELECT count(*) FROM files_in_openscholar_codebase; 
+SELECT count(*) FROM files_in_openscholar_codebase; 
 10167
 ```
 
