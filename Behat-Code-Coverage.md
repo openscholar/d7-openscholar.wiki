@@ -12,4 +12,10 @@ Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLA
 
 ## Collected data
 
-Function and file trace files: https://drive.google.com/file/d/0BySxPAtKBR8WVm1YcWJSdFFoYk0/view?usp=sharing
+Function and file trace files: 
+
+   https://drive.google.com/file/d/0BySxPAtKBR8WVm1YcWJSdFFoYk0/view?usp=sharing
+
+sqlite database containing files and functions used in behat tests: 
+
+   https://drive.google.com/file/d/0BySxPAtKBR8WZ1BJLTJxM2tYT00/view?usp=sharing
