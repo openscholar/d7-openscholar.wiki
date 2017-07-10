@@ -5,71 +5,19 @@ Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLA
 ## File Coverage
 
 ```sql
-sqlite>
-SELECT t2_.fname f
-  FROM files_in_openscholar_codebase t2_
-  LEFT JOIN files_run_in_behat_tests t1_
-  ON t1_.fname = t2_.fname
-  WHERE
-  t1_.fname IS NULL AND
-  t2_.fname LIKE '%os_%';
+sqlite> SELECT t2_.fname f
+          FROM files_in_openscholar_codebase t2_
+          LEFT JOIN files_run_in_behat_tests t1_
+          ON t1_.fname = t2_.fname
+          WHERE
+          t1_.fname IS NULL AND
+          t2_.fname LIKE '%os\_%' ESCAPE '\';
 ```
 ```
-openscholar/modules/contrib/biblio/modules/crossref/biblio.crossref.client.php
-openscholar/modules/contrib/biblio/modules/crossref/biblio_crossref.module
-openscholar/modules/contrib/ctools/views_content/plugins/content_types/views_exposed.inc
-openscholar/modules/contrib/shorten/record_shorten_views_handler_field_hostname.inc
-openscholar/modules/contrib/views/plugins/views_plugin_exposed_form.inc
-openscholar/modules/contrib/views/plugins/views_plugin_exposed_form_basic.inc
-openscholar/modules/contrib/views/plugins/views_plugin_exposed_form_input_required.inc
-openscholar/modules/contrib/views/tests/views_exposed_form.test
-openscholar/modules/contrib/views/tests/views_glossary.test
-openscholar/modules/contrib/views/theme/views-exposed-form.tpl.php
 openscholar/modules/frontend/os_common/os_common.module
 openscholar/modules/harvard/os_pinserver_auth/includes/os_pinserver_auth.private_files.inc
 openscholar/modules/harvard/os_pinserver_auth/includes/os_pinserver_auth.private_sites.inc
 openscholar/modules/harvard/os_pinserver_auth/includes/os_pinserver_auth_stream_wrapper.inc
-openscholar/modules/os/includes/boxes.inc
-openscholar/modules/os/includes/cache.inc
-openscholar/modules/os/includes/expire.file.inc
-openscholar/modules/os/includes/expire.node.inc
-openscholar/modules/os/includes/infinite_scroll.inc
-openscholar/modules/os/includes/layout.inc
-openscholar/modules/os/includes/menu.inc
-openscholar/modules/os/includes/node.inc
-openscholar/modules/os/includes/osUpdateBatch.php
-openscholar/modules/os/includes/pager.inc
-openscholar/modules/os/includes/taxonomy.inc
-openscholar/modules/os/includes/themes.inc
-openscholar/modules/os/includes/update.inc
-openscholar/modules/os/includes/user.inc
-openscholar/modules/os/modules/citation_distribute/citation_distribute.admin.inc
-openscholar/modules/os/modules/citation_distribute/citation_distribute.module
-openscholar/modules/os/modules/citation_distribute/citation_distribute.theme.inc
-openscholar/modules/os/modules/citation_distribute/citation_distribute_repec_cron.sh
-openscholar/modules/os/modules/citation_distribute/plugins/service/citation_distribute_service.inc
-openscholar/modules/os/modules/citation_distribute/plugins/service/citation_distribute_service_googlescholar.inc
-openscholar/modules/os/modules/citation_distribute/plugins/service/citation_distribute_service_googlescholar.theme.inc
-openscholar/modules/os/modules/citation_distribute/plugins/service/citation_distribute_service_repec.inc
-openscholar/modules/os/modules/citation_distribute/plugins/service/citation_distribute_service_sword.inc
-openscholar/modules/os/modules/citation_distribute/plugins/service/citation_distribute_service_sword_dash.inc
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/collection.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/examples/imap-email/configuration.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/examples/imap-email/imap-email.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/examples/imap-email/includes/MimeMailParser.class.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/packager_mets_swap.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/swordappclient.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/swordappentry.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/swordapperrordocument.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/swordapplibraryversion.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/swordappservicedocument.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/test-eprints-swordappclient.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/test-files/mets_swap/SWORD Ariadne Jan 2008.pdf
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/test-files/sword-article.zip
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/test-packager-mets_swap.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/test-swordappclient.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/utils.php
-openscholar/modules/os/modules/citation_distribute/plugins/service/swordapp-php-library-1.0/workspace.php
 openscholar/modules/os/modules/os_activity/os_activity.features.field_base.inc
 openscholar/modules/os/modules/os_activity/os_activity.features.field_instance.inc
 openscholar/modules/os/modules/os_activity/os_activity.features.inc
@@ -184,6 +132,7 @@ openscholar/modules/os/modules/os_mailchimp/os_mailchimp.drush.inc
 openscholar/modules/os/modules/os_mailchimp/os_mailchimp.features.inc
 openscholar/modules/os/modules/os_mailchimp/os_mailchimp.module
 openscholar/modules/os/modules/os_mailchimp/plugins/os_mailchimp_box.inc
+openscholar/modules/os/modules/os_mailchimp/README
 openscholar/modules/os/modules/os_migrate_demo/handlers/node/blog.inc
 openscholar/modules/os/modules/os_migrate_demo/handlers/node/book.inc
 openscholar/modules/os/modules/os_migrate_demo/handlers/node/classes.inc
@@ -383,26 +332,6 @@ openscholar/modules/os/modules/os_wysiwyg/plugins/widget.inc
 openscholar/modules/os/modules/os_wysiwyg_link/os_wysiwyg_link.insert.inc
 openscholar/modules/os/modules/os_wysiwyg_link/os_wysiwyg_link.module
 openscholar/modules/os/modules/os_wysiwyg_link/wysiwyg_plugins/os_link.inc
-openscholar/modules/os/os.api.php
-openscholar/modules/os/os.autocomplete.inc
-openscholar/modules/os/os.box.inc
-openscholar/modules/os/os.context.inc
-openscholar/modules/os/os.cp.inc
-openscholar/modules/os/os.default_elysia_cron_rules.inc
-openscholar/modules/os/os.default_password_policy.inc
-openscholar/modules/os/os.drush.inc
-openscholar/modules/os/os.features.field_base.inc
-openscholar/modules/os/os.features.field_instance.inc
-openscholar/modules/os/os.features.inc
-openscholar/modules/os/os.features.menu_custom.inc
-openscholar/modules/os/os.features.metatag.inc
-openscholar/modules/os/os.features.taxonomy.inc
-openscholar/modules/os/os.features.user_permission.inc
-openscholar/modules/os/os.features.user_role.inc
-openscholar/modules/os/os.pages.inc
-openscholar/modules/os/os.spaces.inc
-openscholar/modules/os/os.strongarm.inc
-openscholar/modules/os/os.views_default.inc
 openscholar/modules/os/plugins/os_context_reaction_block.inc
 openscholar/modules/os_features/os_app_base/os_app_base.features.field_base.inc
 openscholar/modules/os_features/os_app_base/os_app_base.module
@@ -633,10 +562,6 @@ openscholar/themes/os_basetheme/templates/search-block-form.tpl.php
 openscholar/themes/os_basetheme/templates/twitter-pull-listing.tpl.php
 openscholar/themes/os_basetheme/templates/web_widgets_iframe.tpl.php
 openscholar/themes/os_basetheme/templates/web_widgets_iframe_wrapper.tpl.php
-openscholar/themes/weft/flavors/w_african_nostrip/w_african_nostrip.flav
-temporary/biblio/modules/crossref/biblio.crossref.client.php
-temporary/biblio/modules/crossref/biblio_crossref.module
-www/sites/all/modules/acquia_purge/acquia_purge.diagnostics.inc
 ```
 
 ## Function Coverage
