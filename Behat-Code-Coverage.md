@@ -8,9 +8,9 @@ Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLA
 
 ```sql
 SELECT count(*) FROM functions_run_in_behat_tests; 
-658
+-- 658
 SELECT count(*) FROM functions_in_openscholar_codebase; 
-27024
+-- 27024
 ```
 658 / 27024 = 2.435%
 
@@ -18,9 +18,9 @@ SELECT count(*) FROM functions_in_openscholar_codebase;
 
 ```sql
 SELECT count(*) FROM functions_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
-53
+-- 53
 SELECT count(*) FROM functions_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
-1897
+-- 1897
 ```
 53 / 1897 = 2.793%
 
@@ -28,18 +28,18 @@ SELECT count(*) FROM functions_in_openscholar_codebase t2_ WHERE t2_.fname LIKE 
 
 ```sql
 SELECT count(*) FROM files_run_in_behat_tests; 
-370
+-- 370
 SELECT count(*) FROM files_in_openscholar_codebase; 
-10167
+-- 10167
 ```
 
 ### OS File Coverage
 
 ```sql
 SELECT count(*) FROM files_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
-12
+-- 12
 SELECT count(*) FROM files_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
-560
+-- 560
 ```
 
 ## File Coverage Details
