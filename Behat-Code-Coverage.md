@@ -36,16 +36,16 @@ SELECT count(*) FROM files_in_openscholar_codebase;
 ### OS File Coverage
 
 ```sql
-sqlite> SELECT count(*) FROM files_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+SELECT count(*) FROM files_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
 12
-sqlite> SELECT count(*) FROM files_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+SELECT count(*) FROM files_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
 560
 ```
 
 ## File Coverage Details
 
 ```sql
-sqlite> SELECT t2_.fname f
+SELECT t2_.fname f
           FROM files_in_openscholar_codebase t2_
           LEFT JOIN files_run_in_behat_tests t1_
           ON t1_.fname = t2_.fname
@@ -2467,6 +2467,6 @@ Function and file trace files:
 
    https://drive.google.com/file/d/0BySxPAtKBR8WVm1YcWJSdFFoYk0/view?usp=sharing
 
-sqlite database containing files and functions used in behat tests: 
+SQLite database containing files and functions used in behat tests: 
 
    https://drive.google.com/file/d/0BySxPAtKBR8WZ1BJLTJxM2tYT00/view?usp=sharing
