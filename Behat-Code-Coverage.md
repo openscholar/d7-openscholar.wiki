@@ -5,7 +5,14 @@ Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLA
 ## File Coverage
 
 ```sql
-sqlite> SELECT t2_.fname f FROM files_in_openscholar_codebase t2_ LEFT JOIN files_run_in_behat_tests t1_ ON t1_.fname = t2_.fname WHERE t1_.fname IS NULL AND t2_.fname LIKE '%os_%';
+sqlite>
+SELECT t2_.fname f
+  FROM files_in_openscholar_codebase t2_
+  LEFT JOIN files_run_in_behat_tests t1_
+  ON t1_.fname = t2_.fname
+  WHERE
+  t1_.fname IS NULL AND
+  t2_.fname LIKE '%os_%';
 ```
 ```
 openscholar/modules/contrib/biblio/modules/crossref/biblio.crossref.client.php
