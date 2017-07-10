@@ -2,7 +2,45 @@
 
 Running our [behat tests](https://github.com/openscholar/openscholar/tree/SCHOLAR-3.x/openscholar/behat) with xdebug trace turned on (`xdebug.auto_trace=1`) outputs about 30 GBs of trace files.  We can analyze this data to determine which files and functions our [regular tests](travis-ci.org/openscholar/openscholar/builds/) cover (we can't - unfortunately - glean line-by-line coverage information using this technique).
 
-## File Coverage
+## Coverage stats
+
+### Function Coverage
+
+53 / 1897 = 2.793%
+
+```sql
+sqlite> SELECT count(*) FROM functions_run_in_behat_tests; 
+658
+sqlite> SELECT count(*) FROM functions_in_openscholar_codebase; 
+27024
+```
+
+### OS Function Coverage
+
+```sql
+sqlite> SELECT count(*) FROM functions_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+53
+sqlite> SELECT count(*) FROM functions_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+1897
+```
+
+658 / 27024 = 2.435%
+
+### File Coverage
+
+sqlite> SELECT count(*) FROM files_run_in_behat_tests; 
+370
+sqlite> SELECT count(*) FROM files_in_openscholar_codebase; 
+10167
+
+### OS File Coverage
+
+sqlite> SELECT count(*) FROM files_run_in_behat_tests t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+12
+sqlite> SELECT count(*) FROM files_in_openscholar_codebase t2_ WHERE t2_.fname LIKE '%os\_%' ESCAPE '\'; 
+560
+
+## File Coverage Details
 
 ```sql
 sqlite> SELECT t2_.fname f
@@ -564,7 +602,7 @@ openscholar/themes/os_basetheme/templates/web_widgets_iframe.tpl.php
 openscholar/themes/os_basetheme/templates/web_widgets_iframe_wrapper.tpl.php
 ```
 
-## Function Coverage
+## Function Coverage Details
 
 ```sql
 sqlite> 
