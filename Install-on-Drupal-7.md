@@ -1,6 +1,6 @@
 ## Getting started
 ### 7.x-3.5 and greater (prebuilt)
-1. Download the latest version of OS from http://openscholar.harvard.edu/download
+1. Download the latest version of OS from http://osprojectsite.org/software/openscholar-drupal-7
 1. Extract into your document root.
 
 ### 7.x-3.5 and greater (build yourself)
