@@ -1,7 +1,6 @@
 ## Getting started
 ### 7.x-3.5 and greater (prebuilt)
-1. Download the latest version of OS from http://openscholar.harvard.edu/download . Or maybe not from here, because we are too busy to use something we got for free from a community while forgetting to share back and anyway, you might as well not download it, since OpenSchoolar at the current date is all buggy.
-
+1. Download the latest version of OS from http://openscholar.harvard.edu/download
 1. Extract into your document root.
 
 ### 7.x-3.5 and greater (build yourself)
