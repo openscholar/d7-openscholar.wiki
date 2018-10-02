@@ -1,17 +1,13 @@
 ## Getting started
-### 7.x-3.5 and greater (prebuilt)
+### Prebuilt code
 1. Download the latest version of OS from http://osprojectsite.org/software/openscholar-drupal-7
 1. Extract into your document root.
 
-### 7.x-3.5 and greater (build yourself)
+### Build yourself
+1. Install [drush](https://www.drush.org/), if it hasn't been already
 1. Download the latest version of OS from https://github.com/openscholar/openscholar/tags (or git clone)
-1. Build openscholar by running ./scripts/build (drush required)
+1. Build openscholar by running ./scripts/build from the directory you downloaded or cloned OpenScholar into
 1. Create symlink to or point your webserver at 'www'
-
-### 7.x-3.0-4
-1. Download the current version of Drupal 7 (7.20 as of 2/20/13)<br/>e.g. http://drupal.org/project/drupal
-1. Go to the profiles directory in Drupal's docroot<br/>e.g. `cd {drupal root}/profiles`
-1. Download the latest version of OS from https://github.com/openscholar/openscholar/tags (or git clone)
 
 ## Installing the profile
 1. Install the *openscholar* profile for Drupal 7<br/>e.g. by visiting `/install.php` in your browser.
@@ -53,18 +49,16 @@
 
 9
 
-![Screen Shot 2013-03-01 at 10 28 18 AM](https://f.cloud.github.com/assets/228733/211750/62064842-82bf-11e2-904f-320f16632730.png)
+![09_frontpage](https://user-images.githubusercontent.com/611447/46372947-a016b880-c65a-11e8-8358-dd3ec5058324.png)
 
-10
+10. Follow the Steps
 
-![Screen Shot 2013-03-01 at 10 29 20 AM](https://f.cloud.github.com/assets/228733/211751/6788cc2c-82bf-11e2-9fe2-11d97d07f9ad.png)
+![10_site_register](https://user-images.githubusercontent.com/611447/46372968-b02e9800-c65a-11e8-8e6a-164e73aeba6b.png)
 
 11
 
-![Screen Shot 2013-03-01 at 10 29 49 AM](https://f.cloud.github.com/assets/228733/211753/6cf90a32-82bf-11e2-9e00-c345190aca6a.png)
+![11_site_finished](https://user-images.githubusercontent.com/611447/46372989-b91f6980-c65a-11e8-950b-80a405cc09d3.png)
 
 12
 
-![Screen Shot 2013-03-01 at 10 31 04 AM](https://f.cloud.github.com/assets/228733/211758/79cb54ae-82bf-11e2-877b-acabcd5cf935.png)
-
-![Screen Shot 2013-03-01 at 10 30 13 AM](https://f.cloud.github.com/assets/228733/211754/721e1afc-82bf-11e2-93de-17f766f1d358.png)
+![12_new_site](https://user-images.githubusercontent.com/611447/46373005-c177a480-c65a-11e8-88ba-ad56ab88a423.png)
