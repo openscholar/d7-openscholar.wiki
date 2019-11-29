@@ -12,6 +12,10 @@
 
 ### Motivation:
 
+### Acceptance Criteria
+
+1. 
+
 ### Technical implementation:
 
 - 
@@ -21,10 +25,6 @@
 ### Tasks:
 
 - [ ] 
-
-### Acceptance Criteria
-
-1. 
 
 ### Notes:
 
