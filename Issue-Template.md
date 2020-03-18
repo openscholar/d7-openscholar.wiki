@@ -14,7 +14,11 @@
 
 ### Acceptance Criteria
 
-1. 
+- [ ] 
+
+### Probable resolution:
+
+- 
 
 ### Technical implementation:
 
