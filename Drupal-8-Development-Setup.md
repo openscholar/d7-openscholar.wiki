@@ -9,10 +9,7 @@ After that:
 
 ```bash
 
-git clone https://github.com/subhojit777/traefik-helper.git traefik-helper
-cd traefik-helper
-./traefik-helper.sh up -d
-cd ..
+
 git clone --branch 8.x-1.x-dev https://github.com/openscholar/openscholar.git some-dir
 cd some-dir
 cp defaults/.env .
@@ -24,6 +21,12 @@ cp defaults/settings.php web/sites/default
 ./drush.sh site-install openscholar -vvv -y --db-url=mysql://osd8dev:drupal@mariadb/osd8dev --existing-config --account-pass=ADMIN_PASSWORD
 make
 ./drush.sh cr
+
+cd ..
+# set up traefik
+git clone https://github.com/subhojit777/traefik-helper.git traefik-helper
+cd traefik-helper
+./traefik-helper.sh up -d
 ```
 
 Access your development setup from http://home.d8.theopenscholar.com
