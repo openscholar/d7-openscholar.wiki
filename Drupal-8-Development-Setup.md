@@ -18,7 +18,7 @@ docker-compose up -d
 docker-compose exec php composer install
 cp defaults/settings.local.php web/sites/default
 cp defaults/settings.php web/sites/default
-./drush.sh site-install openscholar -vvv -y --db-url=mysql://osd8dev:drupal@mariadb/osd8dev --existing-config --account-pass=ADMIN_PASSWORD
+./drush.sh site-install openscholar -vvv -y --db-url=mysql://osd8dev:drupal@mysql/osd8dev --existing-config --account-pass=ADMIN_PASSWORD
 make
 ./drush.sh cr
 
