@@ -1,4 +1,4 @@
-[简体中文](https://github.com/openscholar/openscholar/wiki/主页)
+[简体中文](https://github.com/openscholar/d7-openscholar/wiki/主页)
 ## OpenScholar: web site-creation package
 * full-featured
 * open-source
@@ -6,13 +6,13 @@
 
 For general (non-developer) questions, please ask in our [Support Center](http://support.openscholar.harvard.edu) or [Community Forums](http://community.openscholar.harvard.edu)
 
-For developers, see the [glossary](https://github.com/openscholar/openscholar/wiki/Glossary).
+For developers, see the [glossary](https://github.com/openscholar/d7-openscholar/wiki/Glossary).
 
 ## Getting Started
 
-1. [Install](https://github.com/openscholar/openscholar/wiki/Install) the Drupal profile ([Troubleshooting](https://github.com/openscholar/openscholar/wiki/Troubleshooting))
+1. [Install](https://github.com/openscholar/d7-openscholar/wiki/Install) the Drupal profile ([Troubleshooting](https://github.com/openscholar/d7-openscholar/wiki/Troubleshooting))
 1. [[Create a virtual site (vsite)]]
-1. [Customize](https://github.com/openscholar/openscholar/wiki/Customize) everything really simply
+1. [Customize](https://github.com/openscholar/d7-openscholar/wiki/Customize) everything really simply
 1. Repeat steps 2-4
 
 ## Get Involved
@@ -27,14 +27,14 @@ For developers, see the [glossary](https://github.com/openscholar/openscholar/wi
 
 ### Administration
 
-* [Customize the Harvard branding header and footer on HWPI themes](https://github.com/openscholar/openscholar/wiki/Customize-HWPI-theme-branding-regions)
+* [Customize the Harvard branding header and footer on HWPI themes](https://github.com/openscholar/d7-openscholar/wiki/Customize-HWPI-theme-branding-regions)
 * [[Site Administration Guide]]
 * [[OS Apps Overview]]
 
 ### Recipes
 
-* [How to create an OS App](https://github.com/openscholar/openscholar/wiki/How-to-create-an-os-app)
-* [How to create an OS Box](https://github.com/openscholar/openscholar/wiki/How-to-create-an-OS-box)
+* [How to create an OS App](https://github.com/openscholar/d7-openscholar/wiki/How-to-create-an-os-app)
+* [How to create an OS Box](https://github.com/openscholar/d7-openscholar/wiki/How-to-create-an-OS-box)
 * [[Migrating OpenScholar from Drupal 6 to Drupal 7]]
 
 ### Best Practices
